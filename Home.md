@@ -1,3 +1,9 @@
 **ANZ_Spring Wiki!!!**
 
-![wikipedia](https://user-images.githubusercontent.com/43512582/173678225-0643a5d4-c28f-41ed-ae53-b35bf8348657.png)
+# Content
+
+- [Installation](https://github.com/chfle/ANZ_Spring/wiki/Installation)
+- [Frameworks](https://github.com/chfle/ANZ_Spring/wiki/Frameworks)
+- [Database schema](https://github.com/chfle/ANZ_Spring/wiki/Database-schema)
+- [Application security](https://github.com/chfle/ANZ_Spring/wiki/Application-security)
+- [Docker](https://github.com/LokCenter/AZN_Spring/wiki/Docker)
