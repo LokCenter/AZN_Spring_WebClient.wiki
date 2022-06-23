@@ -18,5 +18,7 @@ connect to sql shell
 create database azn and give user "azn" all privileges on it without grant permission
 
 `create database azn;`
+
 `grant all privileges on azn.* to 'azn'@'%';`
+
 `flush privilges;`
