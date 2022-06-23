@@ -3,14 +3,14 @@
 
 # Mariadb:
 #get docker image of mariadb
-docker pull mariadb
+`docker pull mariadb`
 #start an instance with open port to outside and automatic restart in cased it wasnt stopped on purpose and set password for root and also create a new user
 #On deployment the "-p" statement will be removed, so the database cannot be accessed from the outside anymore.
-docker run --detach -p 3306:3306 --restart unless-stopped --name mariadb --env MARIADB_USER=azn --env MARIADB_PASSWORD=615465489156 --env MARIADB_ROOT_PASSWORD=615465489156  mariadb:latest
+`docker run --detach -p 3306:3306 --restart unless-stopped --name mariadb --env MARIADB_USER=azn --env MARIADB_PASSWORD=615465489156 --env MARIADB_ROOT_PASSWORD=615465489156  mariadb:latest`
 #connect to sql shell
-docker exec -it mariadb mysql -u root -p
+`docker exec -it mariadb mysql -u root -p`
 #create database azn
-create database azn;
+`create database azn;`
 #give user azn all privileges on database azn without grant permission
-grant all privileges on azn.* to 'azn'@'%';
-flush privilges;
+`grant all privileges on azn.* to 'azn'@'%';`
+`flush privilges;`
