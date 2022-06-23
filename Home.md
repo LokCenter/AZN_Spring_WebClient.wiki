@@ -1,5 +1,3 @@
-**ANZ_Spring Wiki!!!**
-
 # Content
 
 - [Installation](https://github.com/chfle/ANZ_Spring/wiki/Installation)
