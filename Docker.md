@@ -1,6 +1,6 @@
-# Prerequisites:
+# Prerequisites
 * Docker installed
-# Mariadb:
+# Mariadb
 get docker image of mariadb
 
 `docker pull mariadb`
