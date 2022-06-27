@@ -16,14 +16,14 @@ docker run --detach -p 3306:3306 --restart unless-stopped --name mariadb --env M
 ```
 connect to sql shell
 
-```sql
+```sh
 docker exec -it mariadb mysql -u root -p
 ```
 
 create database azn and give user "azn" all privileges on it without grant permission
 
-`create database azn;`
-
-`grant all privileges on azn.* to 'azn'@'%';`
-
-`flush privilges;`
+```sql
+create database azn;
+grant all privileges on azn.* to 'azn'@'%';
+flush privilges;
+```
