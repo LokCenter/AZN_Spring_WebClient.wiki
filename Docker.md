@@ -20,7 +20,8 @@ config set requiredpass PASSWORD
 Install and run cassandra
 ```sh
 docker pull cassandra
-docker run --detach -p 9042:9042 --restart unless-stopped --name cassandra -d cassandra
+mkdir /cassandra
+docker run --detach -p 9042:9042 --restart unless-stopped --name cassandra -v /cassandra:/var/lib/cassandra -d cassandra
 ```
 install text editor for container (in this case nano) and enter container bash
 ```sh
