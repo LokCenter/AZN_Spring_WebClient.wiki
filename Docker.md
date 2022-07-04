@@ -14,7 +14,7 @@ config set requiredpass PASSWORD
 # Cassandra
 ```sh
 docker pull cassandra
-docker run --detach -p 9142:9142 --restart unless-stopped --name cassandra -d cassandra
+docker run --detach -p 9042:9042 --restart unless-stopped --name cassandra -d cassandra
 ```
 install text editor for container (in this case nano)
 ```sh
