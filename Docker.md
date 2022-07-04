@@ -8,7 +8,7 @@ docker run --detach -p 6379:6379 --restart unless-stopped --name redis -d redis 
 docker exec -it redis redis-cli
 ```
 ```redis
-config set requiredpass 615465489156
+config set requiredpass PASSWORD
 ```
 
 # Cassandra
@@ -32,5 +32,13 @@ docker restart cassandra
 ```
 Enter CQL Shell
 ```sh
-docker exec -it cassandra cqlsh
+docker exec -it cassandra cqlsh -u cassandra -p cassandra
+```
+Change the default password for the user casssandra
+```cqlsh
+ALTER USER cassandra WITH PASSWORD 'PASSWORD';
+```
+Create new user azn
+```cqlsh
+CREATE USER azn WITH PASSWORD 'PASSWORD' SUPERUSER;
 ```
