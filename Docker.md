@@ -20,6 +20,8 @@ install text editor for container (in this case nano)
 ```sh
 docker exec -it cassandra bash -c 'apt-get -y update && apt -y install nano'
 docker exec -it cassandra bash
+```
+```sh
 nano /etc/cassandra/cassandra.yaml
 ```
 Edit the cassandra.yaml (/etc/cassandra/cassandra.yaml) and change the following properties
