@@ -45,3 +45,8 @@ Create new user azn
 ```cqlsh
 CREATE USER azn WITH PASSWORD 'PASSWORD';
 ```
+Create keyspace and give user azn all permissions for it
+```cqlsh
+create keyspace azn with replication = {'class': 'SimpleStrategy', 'replication_factor': 1};
+grant all permissions on keyspace azn to azn;
+```
