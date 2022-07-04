@@ -2,29 +2,35 @@
 * Docker installed
 
 # Redis
+Install and run Redis
 ```sh
 docker pull redis
 docker run --detach -p 6379:6379 --restart unless-stopped --name redis -d redis redis-server --save 60 1 --loglevel warning
+```
+Enter redis-cli
+```sh
 docker exec -it redis redis-cli
 ```
+Set password
 ```redis
 config set requiredpass PASSWORD
 ```
 
 # Cassandra
+Install and run cassandra
 ```sh
 docker pull cassandra
 docker run --detach -p 9042:9042 --restart unless-stopped --name cassandra -d cassandra
 ```
-install text editor for container (in this case nano)
+install text editor for container (in this case nano) and enter container bash
 ```sh
 docker exec -it cassandra bash -c 'apt-get -y update && apt -y install nano'
 docker exec -it cassandra bash
 ```
+Enter the configuration file cassandra.yaml (/etc/cassandra/cassandra.yaml) and change the following properties
 ```sh
 nano /etc/cassandra/cassandra.yaml
 ```
-Edit the cassandra.yaml (/etc/cassandra/cassandra.yaml) and change the following properties
 * authorizer : CassandraAuthorizer
 * authenticator : PasswordAuthenticator
 then exit the container
