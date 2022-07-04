@@ -50,7 +50,9 @@ docker exec -it cassandra bash -c 'apt-get -y update && apt -y install nano'
 Edit the cassandra.yaml (/etc/cassandra/cassandra.yaml) and change the following properties
 * authorizer : CassandraAuthorizer
 * authenticator : PasswordAuthenticator
-
+```sh
+service cassandra restart
+```
 ```sh
 docker exec -it cassandra cqlsh
 ```
