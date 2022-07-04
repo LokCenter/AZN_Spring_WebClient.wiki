@@ -1,5 +1,6 @@
 # Prerequisites
 * Docker installed
+* active internet connection
 
 # Redis
 Install and run Redis
