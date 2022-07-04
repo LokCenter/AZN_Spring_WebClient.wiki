@@ -27,6 +27,7 @@ nano /etc/cassandra/cassandra.yaml
 Edit the cassandra.yaml (/etc/cassandra/cassandra.yaml) and change the following properties
 * authorizer : CassandraAuthorizer
 * authenticator : PasswordAuthenticator
+then exit the container
 
 Restart cassandra container
 ```sh
