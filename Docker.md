@@ -28,12 +28,12 @@ grant all privileges on azn.* to 'azn'@'%';
 flush privilges;
 ```
 
+# Redis
 ```sh
 docker pull redis
 docker run --detach -p 6379:6379 --restart unless-stopped --name redis -d redis redis-server --save 60 1 --loglevel warning
 docker exec -it redis redis-cli
 ```
-# Redis
 ```redis
 config set requiredpass 615465489156
 ```
