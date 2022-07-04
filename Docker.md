@@ -51,7 +51,7 @@ Edit the cassandra.yaml (/etc/cassandra/cassandra.yaml) and change the following
 * authorizer : CassandraAuthorizer
 * authenticator : PasswordAuthenticator
 ```sh
-service cassandra restart
+docker restart cassandra
 ```
 ```sh
 docker exec -it cassandra cqlsh
