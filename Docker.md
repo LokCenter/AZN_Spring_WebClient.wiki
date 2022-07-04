@@ -28,14 +28,12 @@ install text editor for container (in this case nano) and enter container bash
 docker exec -it cassandra bash -c 'apt-get -y update && apt -y install nano'
 docker exec -it cassandra bash
 ```
-Enter the configuration file cassandra.yaml (/etc/cassandra/cassandra.yaml) and change the following properties
+Enter the configuration file cassandra.yaml (/etc/cassandra/cassandra.yaml) and change the following properties then save and exit the container
 ```sh
 nano /etc/cassandra/cassandra.yaml
 ```
 * authorizer : CassandraAuthorizer
 * authenticator : PasswordAuthenticator
-
-then exit the container
 
 Restart cassandra container
 ```sh
