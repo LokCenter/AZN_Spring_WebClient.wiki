@@ -34,6 +34,7 @@ nano /etc/cassandra/cassandra.yaml
 ```
 * authorizer : CassandraAuthorizer
 * authenticator : PasswordAuthenticator
+
 then exit the container
 
 Restart cassandra container
