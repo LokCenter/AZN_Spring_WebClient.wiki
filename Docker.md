@@ -57,3 +57,12 @@ Create keyspace and give user azn all permissions on it
 create keyspace azn with replication = {'class': 'SimpleStrategy', 'replication_factor': 1};
 grant all permissions on keyspace azn to azn;
 ```
+
+
+First container
+```sh
+docker run --detach -p 7000:7000 -p 9042:9042 --restart unless-stopped -e CASSANDRA_BROADCAST_ADDRESS=192.168.55.49 --name cassandra -v /cassandra:/var/lib/cassandra -d cassandra
+```
+Second container
+```sh
+```
