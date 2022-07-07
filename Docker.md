@@ -45,15 +45,15 @@ Enter CQL Shell
 docker exec -it cassandra cqlsh -u cassandra -p cassandra
 ```
 Change the default password for the user casssandra
-```cqlsh
+```cql
 ALTER USER cassandra WITH PASSWORD 'PASSWORD';
 ```
 Create new user azn
-```cqlsh
+```cql
 CREATE USER azn WITH PASSWORD 'PASSWORD';
 ```
 Create keyspace and give user azn all permissions on it
-```cqlsh
+```cql
 create keyspace azn with replication = {'class': 'SimpleStrategy', 'replication_factor': 1};
 grant all permissions on keyspace azn to azn;
 ```
@@ -61,8 +61,14 @@ grant all permissions on keyspace azn to azn;
 
 First container
 ```sh
-docker run --detach -p 7000:7000 -p 9042:9042 --restart unless-stopped -e CASSANDRA_BROADCAST_ADDRESS=192.168.55.49 --name cassandra -v /cassandra:/var/lib/cassandra -d cassandra
+docker run -v /cassandra:/var/lib/cassandra -d -p 7000:7000 -p 9042:9042 --restart unless-stopped -e CASSANDRA_BROADCAST_ADDRESS=192.168.55.49 --name cassandra -d cassandra
+docker exec -it cassandra bash
+cqlsh
 ```
-Second container
+```cql
+UPDATE system.local SET cluster_name = 'AZN_Cluster' where key='local';
+```
+Second container on another pc
 ```sh
+docker run --detach -p 7000:7000 --restart unless-stopped -e CASSANDRA_CLUSTER_NAME=AZN_Cluster -e CASSANDRA_BROADCAST_ADDRESS=192.168.55.50 -e CASSANDRA_SEEDS=192.168.55.49 --name cassandra -d cassandra
 ```
