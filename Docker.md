@@ -67,6 +67,8 @@ if the first container must be recreated:
 ```sh
 docker run -v /cassandra:/var/lib/cassandra -d -p 7000:7000 -p 9042:9042 --restart unless-stopped -e CASSANDRA_BROADCAST_ADDRESS=192.168.55.49 --name cassandra -d cassandra -Dcassandra.config=/path/to/cassandra.yaml
 ```
+Please prefix the file with [file:///] for local files and [file://<server>/] for remote files.
+
 ```sh
 docker exec -it cassandra bash
 cqlsh
