@@ -17,58 +17,47 @@ Set password
 config set requiredpass PASSWORD
 ```
 
-# Cassandra
-Install and run cassandra
-```sh
-docker pull cassandra
-mkdir /cassandra
-docker run --detach -p 9042:9042 --restart unless-stopped --name cassandra -v /cassandra:/var/lib/cassandra -d cassandra
-```
-install text editor for container (in this case nano) and enter container bash
-```sh
-docker exec -it cassandra bash -c 'apt-get -y update && apt -y install nano'
-docker exec -it cassandra bash
-```
-Enter the configuration file cassandra.yaml (/etc/cassandra/cassandra.yaml) and change the following properties then save and exit the container
-```sh
-nano /etc/cassandra/cassandra.yaml
-```
-* authorizer : CassandraAuthorizer
-* authenticator : PasswordAuthenticator
-
-Restart cassandra container
-```sh
-docker restart cassandra
-```
-Enter CQL Shell
-```sh
-docker exec -it cassandra cqlsh -u cassandra -p cassandra
-```
-Change the default password for the user casssandra
-```cql
-ALTER USER cassandra WITH PASSWORD 'PASSWORD';
-```
-Create new user azn
-```cql
-CREATE USER azn WITH PASSWORD 'PASSWORD';
-```
-Create keyspace and give user azn all permissions on it
-```cql
-create keyspace azn with replication = {'class': 'SimpleStrategy', 'replication_factor': 1};
-grant all permissions on keyspace azn to azn;
-```
 
 
-First container
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# MariaDB
+get docker image of mariadb
 ```sh
-docker run -v /cassandra:/var/lib/cassandra -d -p 7000:7000 -p 9042:9042 --restart unless-stopped -e CASSANDRA_BROADCAST_ADDRESS=192.168.55.49 --name cassandra -d cassandra
-docker exec -it cassandra bash
-cqlsh
+docker pull mariadb
 ```
-```cql
-UPDATE system.local SET cluster_name = 'AZN_Cluster' where key='local';
-```
-Second container on another pc
+start an instance with open port to outside and automatic restart in cased it wasnt stopped on purpose and set password for root and also create a new user
+On deployment the "-p" statement will be removed, so the database cannot be accessed from the outside anymore.
 ```sh
-docker run --detach -p 7000:7000 --restart unless-stopped -e CASSANDRA_CLUSTER_NAME=AZN_Cluster -e CASSANDRA_BROADCAST_ADDRESS=192.168.55.50 -e CASSANDRA_SEEDS=192.168.55.49 --name cassandra -d cassandra
+docker run -v /mariadb --detach -p 3306:3306 --restart unless-stopped --name mariadb --env MARIADB_USER=azn --env MARIADB_PASSWORD=PASSWORD --env MARIADB_ROOT_PASSWORD=PASSWORD mariadb:latest
+```
+connect to sql shell
+```sh
+docker exec -it mariadb mysql -u root -p
+```
+create database azn
+
+```sql
+create database azn;
+```
+give user azn all privileges on database azn without grant permission
+
+```sql
+grant all privileges on azn.* to 'azn'@'%';
+flush privileges;
 ```
