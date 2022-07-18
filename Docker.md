@@ -17,25 +17,6 @@ Set password
 config set requiredpass PASSWORD
 ```
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # MariaDB
 get docker image of mariadb
 ```sh
