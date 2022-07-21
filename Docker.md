@@ -70,9 +70,9 @@ docker run -d --restart unless-stopped --network azn --name aznrserver -t ghcr.i
 ## Web Client
 Get docker image
 ```sh
-docker pull docker pull ghcr.io/lokcenter/azn_spring_webclient:main
+docker pull ghcr.io/lokcenter/azn_spring_webclient:main
 ```
 Start the web client
 ```sh
-docker run -d -p 8880:8880 --restart unless-stopped --name aznwserver --network azn -t docker pull ghcr.io/lokcenter/azn_spring_webclient:main
+docker run -d -p 8880:8880 --restart unless-stopped --name aznwserver --network azn -t ghcr.io/lokcenter/azn_spring_webclient:main
 ```
