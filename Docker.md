@@ -31,7 +31,8 @@ Get docker image of MariaDB
 ```sh
 docker pull mariadb
 ```
-Start an instance with automatic restart if not stopped manually and set a password for root and also create a new user with a password
+Start an instance with automatic restart if not stopped manually and set a password for root and also create a new user with a password.
+A persistent storage location is also defined. In this case /mariadb
 ```sh
 docker run -v /mariadb/:/var/lib/mysql --detach --network azn --restart unless-stopped --name mariadb --env MARIADB_USER=azn --env MARIADB_PASSWORD=PASSWORD --env MARIADB_ROOT_PASSWORD=PASSWORD mariadb:latest
 ```
