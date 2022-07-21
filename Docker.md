@@ -1,6 +1,12 @@
 # Prerequisites
 * Docker installed
-* active internet connection
+* Active internet connection
+
+# Networking
+Create a new user-defined bridge network in order to be able to use aliases instead of ips. [Further information](https://docs.docker.com/network/bridge/)
+```sh
+docker network create azn
+```
 
 # Redis
 Install and run Redis
