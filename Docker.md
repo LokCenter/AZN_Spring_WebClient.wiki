@@ -50,15 +50,27 @@ Grant user 'azn' all privileges on database 'azn' without grant permission
 grant all privileges on azn.* to 'azn'@'%';
 flush privileges;
 ```
-
+# Project packages
+Login to github via docker
+```sh
+docker login ghcr.io -u USERNAME -p PASSWORD
+```
 # Ressource Server
+Get docker image
+```sh
+docker pull ghcr.io/lokcenter/azn_rserver:latest
+```
 Start the ressource server
 ```sh
-docker run -d --restart unless-stopped --network azn --name aznrserver -t azn_rserver
+docker run -d --restart unless-stopped --network azn --name aznrserver -t ghcr.io/lokcenter/azn_rserver:latest
 ```
 
 # Web Client
+Get docker image
+```sh
+docker pull ghcr.io/lokcenter/azn_wserver:latest
+```
 Start the web client
 ```sh
-docker run -d -p 8880:8880 --restart unless-stopped --name aznwserver --network azn -t azn_wserver
+docker run -d -p 8880:8880 --restart unless-stopped --name aznwserver --network azn -t ghcr.io/lokcenter/azn_wserver:latest
 ```
