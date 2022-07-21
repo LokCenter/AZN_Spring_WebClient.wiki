@@ -1,6 +1,7 @@
 # Prerequisites
 * Docker installed
 * Active internet connection
+* Github account with permission to read/clone the repository
 
 # Networking
 Create a new user-defined bridge network in order to be able to use aliases instead of ips. [Further information](https://docs.docker.com/network/bridge/)
