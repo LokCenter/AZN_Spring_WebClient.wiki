@@ -60,19 +60,19 @@ docker login ghcr.io -u USERNAME -p PASSWORD
 ## Resource Server
 Get docker image
 ```sh
-docker pull ghcr.io/lokcenter/azn_rserver:latest
+docker pull ghcr.io/lokcenter/azn_rserver:main
 ```
 Start the resource server
 ```sh
-docker run -d --restart unless-stopped --network azn --name aznrserver -t ghcr.io/lokcenter/azn_rserver:latest
+docker run -d --restart unless-stopped --network azn --name aznrserver -t ghcr.io/lokcenter/azn_rserver:main
 ```
 
 ## Web Client
 Get docker image
 ```sh
-docker pull ghcr.io/lokcenter/azn_wserver:latest
+docker pull ghcr.io/lokcenter/azn_wserver:main
 ```
 Start the web client
 ```sh
-docker run -d -p 8880:8880 --restart unless-stopped --name aznwserver --network azn -t ghcr.io/lokcenter/azn_wserver:latest
+docker run -d -p 8880:8880 --restart unless-stopped --name aznwserver --network azn -t ghcr.io/lokcenter/azn_wserver:main
 ```
