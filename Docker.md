@@ -56,12 +56,12 @@ Login to github via docker
 ```sh
 docker login ghcr.io -u USERNAME -p PASSWORD
 ```
-## Ressource Server
+## Resource Server
 Get docker image
 ```sh
 docker pull ghcr.io/lokcenter/azn_rserver:latest
 ```
-Start the ressource server
+Start the resource server
 ```sh
 docker run -d --restart unless-stopped --network azn --name aznrserver -t ghcr.io/lokcenter/azn_rserver:latest
 ```
