@@ -8,5 +8,6 @@
 
 ## Physical Data Model
 
-![Physical_Model](https://user-images.githubusercontent.com/41156394/190075508-4337e1c5-b875-4c5f-82df-a1119f081240.png)
+![Physical_Model](https://user-images.githubusercontent.com/41156394/190075722-0bf426e5-6475-4571-a50a-cf23bacac640.png)
+
 
