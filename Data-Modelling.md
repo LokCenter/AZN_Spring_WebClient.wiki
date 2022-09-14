@@ -1,5 +1,5 @@
-# Data Modeling
-For more information regarding data modelling with cassandra check the following links
+# Data Modelling
+For more information regarding data modelling with cassandra, the following links could be helpful
 * https://cassandra.apache.org/doc/latest/cassandra/data_modeling/intro.html
 
 ## ER-Model
