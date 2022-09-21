@@ -16,7 +16,7 @@ docker pull cassandra
 ```
 Run cassandra
 ```sh
-docker run --detach --restart unless-stopped --network azn -e CASSANDRA_CLUSTER_NAME=AZN_Cluster -e CASSANDRA_BROADCAST_ADDRESS=IPADRESS -e CASSANDRA_SEEDS=IPADDRESS --name cassandra -v /cassandra:/var/lib/cassandra -d cassandra
+docker run --detach --restart unless-stopped -p 7000:7000--network azn -e CASSANDRA_CLUSTER_NAME=AZN_Cluster -e CASSANDRA_BROADCAST_ADDRESS=IPADRESS -e CASSANDRA_SEEDS=IPADDRESS --name cassandra -v /cassandra:/var/lib/cassandra -d cassandra
 ```
 Install text editor for container (in this case nano) and enter container bash
 ```sh
