@@ -18,7 +18,7 @@ Run cassandra
 ```sh
 docker run --detach --restart unless-stopped --network azn -e CASSANDRA_CLUSTER_NAME=AZN_Cluster -e CASSANDRA_BROADCAST_ADDRESS=IPADRESS -e CASSANDRA_SEEDS=IPADDRESS --name cassandra -v /cassandra:/var/lib/cassandra -d cassandra
 ```
-install text editor for container (in this case nano) and enter container bash
+Install text editor for container (in this case nano) and enter container bash
 ```sh
 docker exec -it cassandra bash -c 'apt-get -y update && apt -y install nano'
 docker exec -it cassandra bash
