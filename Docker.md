@@ -21,13 +21,24 @@ docker run --detach --restart unless-stopped --network azn -e POSTGRES_USER=post
 
 ## On initial setup
 
+Enter psql
 ```sh
 docker exec -it postgres psql -U postgres
 ```
+Create user azn
 ```psql
-create user azn with password 'PASSWORD';
-create database azn;
+create user azn with password 'PASSWORD' ;
+```
+Create database azn
+```psql
+create database azn ;
+```
+Grant all permission of database azn to user azn
+```psql
 GRANT ALL ON DATABASE azn TO azn ;
+```
+Set ownership of database azn to user azn
+```psql
 alter database azn OWNER TO azn ;
 ```
 # Memcached
