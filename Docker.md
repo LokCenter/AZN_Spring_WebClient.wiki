@@ -19,7 +19,7 @@ Start container
 docker run --detach --restart unless-stopped --network azn -e POSTGRES_USER=postgres -e POSTGRES_PASSWORD=mysecretpassword --name postgres -v /postgres:/var/lib/postgresql/data -d postgres
 ```
 
-## On initial setup
+### On initial setup
 
 Enter psql
 ```sh
