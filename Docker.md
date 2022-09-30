@@ -43,7 +43,14 @@ alter database azn OWNER TO azn ;
 ```
 # Memcached
 
-To be written
+Get docker image
+```sh
+docker pull memcached
+```
+Start container
+```sh
+docker run --detach --restart unless-stopped --network azn --name memcached -d memcached
+```
 
 # Project packages
 Login to github via docker
