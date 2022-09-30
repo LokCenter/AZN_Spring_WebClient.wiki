@@ -10,8 +10,26 @@ docker network create azn
 ```
 # ProstgreSQL
 
-To be written
+Get docker image
+```sh
+docker pull postgres
+```
+Start container
+```sh
+docker run --detach --restart unless-stopped --network azn -e POSTGRES_USER=postgres -e POSTGRES_PASSWORD=mysecretpassword --name postgres -v /postgres:/var/lib/postgresql/data -d postgres
+```
 
+## On initial setup
+
+```sh
+docker exec -it postgres psql -U postgres
+```
+```psql
+create user azn with password 'PASSWORD';
+create database azn;
+GRANT ALL ON DATABASE azn TO azn ;
+alter database azn OWNER TO azn ;
+```
 # Memcached
 
 To be written
