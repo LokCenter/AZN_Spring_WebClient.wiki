@@ -41,6 +41,10 @@ Set ownership of database azn to user azn
 ```psql
 alter database azn OWNER TO azn ;
 ```
+Enable PostgreSQL hstore extension
+```psql
+CREATE EXTENSION hstore;
+```
 # Memcached
 
 Get docker image
