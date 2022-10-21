@@ -16,7 +16,15 @@ docker pull postgres
 ```
 Start container
 ```sh
-docker run --detach --restart unless-stopped --network azn -e POSTGRES_USER=postgres -e POSTGRES_PASSWORD=mysecretpassword --name postgres -v /postgres:/var/lib/postgresql/data -d postgres
+docker run \
+--detach \
+--restart unless-stopped \
+--network azn \
+-e POSTGRES_USER=postgres \
+-e POSTGRES_PASSWORD=mysecretpassword \
+--name postgres \
+-v /postgres:/var/lib/postgresql/data \
+-d postgres
 ```
 
 ### On initial setup
@@ -53,7 +61,12 @@ docker pull memcached
 ```
 Start container
 ```sh
-docker run --detach --restart unless-stopped --network azn --name memcached -d memcached
+docker run \
+--detach \
+--restart unless-stopped \
+--network azn \
+--name memcached \
+-d memcached
 ```
 
 # Project packages
@@ -68,7 +81,12 @@ docker pull ghcr.io/lokcenter/azn_spring_resourceserver:main
 ```
 Start the resource server
 ```sh
-docker run -d --restart unless-stopped --network azn --name aznrserver -t ghcr.io/lokcenter/azn_spring_resourceserver:main
+docker run \
+-d \
+--restart unless-stopped \
+--network azn \
+--name aznrserver \
+-t ghcr.io/lokcenter/azn_spring_resourceserver:main
 ```
 
 ## Web Client
@@ -78,5 +96,11 @@ docker pull ghcr.io/lokcenter/azn_spring_webclient:main
 ```
 Start the web client
 ```sh
-docker run -d -p 8880:8880 --restart unless-stopped --name aznwserver --network azn -t ghcr.io/lokcenter/azn_spring_webclient:main
+docker run \
+-d \
+-p 8880:8880 \
+--restart unless-stopped \
+--name aznwserver \
+--network azn \
+-t ghcr.io/lokcenter/azn_spring_webclient:main
 ```
