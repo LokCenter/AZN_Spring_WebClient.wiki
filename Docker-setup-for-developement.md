@@ -21,7 +21,7 @@ docker run \
 --restart unless-stopped \
 --network azn \
 -e POSTGRES_USER=postgres \
--e POSTGRES_PASSWORD=mysecretpassword \
+-e POSTGRES_PASSWORD=615465489156 \
 --name postgres \
 -v /postgres:/var/lib/postgresql/data \
 -d postgres
@@ -35,7 +35,7 @@ docker exec -it postgres psql -U postgres
 ```
 Create user azn
 ```psql
-create user azn with password 'PASSWORD' ;
+create user azn with password '615465489156' ;
 ```
 Create database azn
 ```psql
