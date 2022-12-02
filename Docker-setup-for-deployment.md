@@ -1,4 +1,4 @@
-**Please replace every placeholder for PASSWORD with an unique and save password.**
+**Please replace every placeholder for PASSWORD with an unique and safe password.**
 # Prerequisites
 * Docker installed
 * Github CLI Installed
