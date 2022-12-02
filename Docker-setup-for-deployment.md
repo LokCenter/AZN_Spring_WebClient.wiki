@@ -1,3 +1,4 @@
+**Please replace every placeholder for PASSWORD with an unique and save password.**
 # Prerequisites
 * Docker installed
 * Github CLI Installed
@@ -22,7 +23,7 @@ docker run \
 --restart unless-stopped \
 --network azn \
 -e POSTGRES_USER=postgres \
--e POSTGRES_PASSWORD=mysecretpassword \
+-e POSTGRES_PASSWORD=PASSWORD \
 --name postgres \
 -v /postgres:/var/lib/postgresql/data \
 -d postgres
