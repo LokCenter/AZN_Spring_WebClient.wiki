@@ -94,6 +94,7 @@ docker run \
 -e spring_cloud_azure_active-directory_credential_client-id=CLIENT-ID \
 -e spring_cloud_azure_active-directory_credential_client-secret=CLIENT-SECRET \
 -e spring_cloud_azure_active-directory_profile_tenant-id=TENANT-ID \
+-e debug=BOOLEAN \
 -t ghcr.io/lokcenter/azn_spring_resourceserver:main
 ```
 
@@ -113,5 +114,6 @@ docker run \
 -e azure_activedirectory_client-id=CLIENT-ID \
 -e azure_activedirectory_client-secret=CLIENT-SECRET \
 -e azure_activedirectory_tenant-id=TENANT-ID \
+-e debug=BOOLEAN \
 -t ghcr.io/lokcenter/azn_spring_webclient:main
 ```
