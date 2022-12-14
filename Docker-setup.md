@@ -116,6 +116,8 @@ docker run \
 -e azure_activedirectory_client-secret=CLIENT-SECRET \
 -e azure_activedirectory_tenant-id=TENANT-ID \
 -e debug=BOOLEAN \
+-e logging_level_org_springframework_web=LOG-LEVEL_SPRING \
+-e spring_mvc_log-request-details=BOOLEAN \
 -v /persistent:/app/persistent \
 -t ghcr.io/lokcenter/azn_spring_webclient:main
 ```
