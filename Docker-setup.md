@@ -1,3 +1,6 @@
+# Disclaimer
+**Make sure you use safe passwords, when creating the following containers.**
+
 # Prerequisites
 * Docker installed
 * Active internet connection
@@ -21,7 +24,7 @@ docker run \
 --restart unless-stopped \
 --network azn \
 -e POSTGRES_USER=postgres \
--e POSTGRES_PASSWORD=615465489156 \
+-e POSTGRES_PASSWORD=PASSWORD \
 --name postgres \
 -v /postgres:/var/lib/postgresql/data \
 -d postgres
@@ -35,7 +38,7 @@ docker exec -it postgres psql -U postgres
 ```
 Create user azn
 ```psql
-create user azn with password '615465489156' ;
+create user azn with password 'PASSWORD' ;
 ```
 Create database azn
 ```psql
@@ -79,13 +82,18 @@ Get docker image
 ```sh
 docker pull ghcr.io/lokcenter/azn_spring_resourceserver:main
 ```
-Start the resource server
+Set your values for the specified variables and then start the resource server
 ```sh
 docker run \
 -d \
 --restart unless-stopped \
 --network azn \
 --name aznrserver \
+-e spring_datasource_username=USERNAME \
+-e spring_datasource_password=PASSWORD \
+-e spring_cloud_azure_active-directory_credential_client-id=CLIENT-ID \
+-e spring_cloud_azure_active-directory_credential_client-secret=CLIENT-SECRET \
+-e spring_cloud_azure_active-directory_profile_tenant-id=TENANT-ID \
 -t ghcr.io/lokcenter/azn_spring_resourceserver:main
 ```
 
@@ -94,7 +102,7 @@ Get docker image
 ```sh
 docker pull ghcr.io/lokcenter/azn_spring_webclient:main
 ```
-Start the web client
+Set your values for the specified variables and then start the web client
 ```sh
 docker run \
 -d \
@@ -102,5 +110,8 @@ docker run \
 --restart unless-stopped \
 --name aznwserver \
 --network azn \
+-e azure_activedirectory_client-id=CLIENT-ID \
+-e azure_activedirectory_client-secret=CLIENT-SECRET \
+-e azure_activedirectory_tenant-id=TENANT-ID \
 -t ghcr.io/lokcenter/azn_spring_webclient:main
 ```
