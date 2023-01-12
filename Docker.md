@@ -1,17 +1,36 @@
-# Disclaimer
+# Documentation
+## Why Docker
+Docker can save a lot of time by reducing the number of problems caused by, for example, dependencies that have problems with each other. In addition, the project can be installed fairly quickly and without problems on any system running Docker, provided that the hardware requirements are met. In addition, the connections between services no longer require IP addresses, but only the names of the containers. Updates are also easier to perform, since only the containers need to be replaced instead of having to install and update new dependencies with each update.
+
+## Dockerfile
+The original Dockerfile was taken from Spring's official documentation and adapted to the project's purposes.
+The creation of the image has two steps.
+In the first step, a container is created where all the required dependencies are installed and then the web client or resource server. During the installation, the tests are disabled, which will be discussed later.
+In the second step, the required data is copied to a new image and reordered. Now the entry point was set, so that the program can be executed later. At the very end, the container is given a name.
+
+## GitHub
+GitHub offers the option to automate some things with GitHub Actions.
+In this project, it has been specified that as soon as changes are pushed, specified tests are run and if these tests are successful, a Docker image is automatically created. Therefore, during installation, all tests are skipped because they have already been run successfully. This has the advantage that the images are only created if all tests are successful, verifying that it is very likely to run without problems.
+
+## Own network and start arguments
+A separate network was created within Docker. This has the advantage that, for example, the resource server no longer needs the IP address of the data bank, but only the name of the container (here, for example, PostgreSQL).
+Some data should not be written permanently into the code, because otherwise we can't create the images via GitHub, because otherwise the passwords and tokens could be read out of the code. To get around this, some start arguments are needed when the container is started. These are then stored in the Container as Environment Variables and can then be read by the application. If there is already data in the code, it will only be used if no start arguments are set.
+
+# Setup manual
+## Disclaimer
 **Make sure you use safe passwords, when creating the following containers.**
 
-# Prerequisites
+## Prerequisites
 * Docker installed
 * Active internet connection
 * Github account with permission to read/clone the repository
 
-# Networking
+## Networking
 Create a new user-defined bridge network in order to be able to use aliases instead of ips. [Further information](https://docs.docker.com/network/bridge/)
 ```sh
 docker network create azn
 ```
-# ProstgreSQL
+## ProstgreSQL
 
 Get docker image
 ```sh
@@ -30,7 +49,7 @@ docker run \
 -d postgres
 ```
 
-### On initial setup
+#### On initial setup
 
 Enter psql
 ```sh
@@ -56,7 +75,7 @@ Enable PostgreSQL hstore extension
 ```psql
 CREATE EXTENSION hstore;
 ```
-# Memcached
+## Memcached
 
 Get docker image
 ```sh
@@ -72,12 +91,12 @@ docker run \
 -d memcached
 ```
 
-# Project packages
+## Project packages
 Login to github via docker
 ```sh
 docker login ghcr.io -u USERNAME -p PASSWORD
 ```
-## Resource Server
+### Resource Server
 Get docker image
 ```sh
 docker pull ghcr.io/lokcenter/azn_spring_resourceserver:main
@@ -99,7 +118,7 @@ docker run \
 -t ghcr.io/lokcenter/azn_spring_resourceserver:main
 ```
 
-## Web Client
+### Web Client
 Get docker image
 ```sh
 docker pull ghcr.io/lokcenter/azn_spring_webclient:main
