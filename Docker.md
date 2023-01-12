@@ -1,6 +1,6 @@
 # Documentation
 ## Why Docker
-Docker can save a lot of time by reducing the number of problems caused by, for example, dependencies that have problems with each other. In addition, the project can be installed fairly quickly and without problems on any system running Docker, provided that the hardware requirements are met. In addition, the connections between services no longer require IP addresses, but only the names of the containers. Updates are also easier to perform, since only the containers need to be replaced instead of having to install and update new dependencies with each update.
+Docker can save a lot of time by reducing the number of problems caused by, for example, dependencies that have problems with each other. In addition, the project can be installed fairly quickly and without issues on any system running Docker, provided that the hardware requirements are met. In addition, the connections between services no longer require IP addresses, but only the names of the containers. Updates are also easier to perform, since only the containers need to be replaced, instead of having to install and update new dependencies with each update.
 
 ## Dockerfile
 The original Dockerfile was taken from Spring's official documentation and adapted to the project's purposes.
@@ -23,10 +23,10 @@ Some data should not be written permanently into the code, because otherwise we 
 ## Prerequisites
 * Docker installed
 * Active internet connection
-* Github account with permission to read/clone the repository
+* GitHub account with permission to read/clone the repository
 
 ## Networking
-Create a new user-defined bridge network in order to be able to use aliases instead of ips. [Further information](https://docs.docker.com/network/bridge/)
+Create a new user-defined bridge network in order to be able to use aliases instead of IPs. [Further information](https://docs.docker.com/network/bridge/)
 ```sh
 docker network create azn
 ```
