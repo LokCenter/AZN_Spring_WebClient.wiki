@@ -1,6 +1,5 @@
 ## CONTENTS 
 
-<details open=true>
   <ol>
     <li>
       <a href="#Build-With">Build With</a>
