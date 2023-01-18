@@ -13,6 +13,12 @@
    </li>
    <li>
       <a href="#Spring-Security">Spring Security</a>
+      <ul>
+        <li><a href="##what-is-spring-security">What is Spring Security?</a></li>
+        <li>
+           <a href="#microsoft-identity-platform">Microsoft identity platform</a>
+        </li>
+      </ul>
    </li>
   </ol>
 
@@ -87,18 +93,18 @@ To create a new application in Microsoft Azure, you can follow these steps:
 
 #### Marry Spring Security with Azure
 
-In order to use the Microsoft login, the login had to be redirected to Microsoft. To make this possible, the Spring security configuration had to be extended with the Microsoft implementations. To do this, I had to create a SecurityConfiguration class that points to Microsoft when logging in. 
+In order to use the Microsoft login, the login had to be redirected to Microsoft. To make this possible, the Spring security configuration had to be extended with the Microsoft implementations. To do this, I had to create a `SecurityConfiguration` class that points to Microsoft when logging in. 
 
 #### Using Microsoft Roles in Spring
 
-To set certain rules in the web app e.g. who has access to the admin page, I use roles e.g. admin and user. This way I have multiple roles set at app registration. By default the roles are sent with each login in the token, but the tokens have the roles in the wrong place, so Spring Boot does not recognize them as such. Therefore I had to rewrite the OAuth2UserService in the SecurityConfiguration class so that the roles are correct again. 
+To set certain rules in the web app e.g., who has access to the admin page, I use roles e.g., admin and user. This way, I have multiple roles set at app registration. By default, the roles are sent with each login in the token, but the tokens have the roles in the wrong place, so Spring Boot does not recognize them as such. Therefore, I had to rewrite the OAuth2UserService in the `SecurityConfiguration` class so that the roles are correct again. 
 
 #### Logout
 
-To logout I had to set in SecurityConfiguration class how Spring Security gets to the Microsoft logout, for this I had to set oidcLogoutSuccessHandler from Microsoft, for this the session was set as invalid and all cookies and tokens were deleted from the user.  If the logout was successful, the user can simply log in again via the page. 
+To logout I had to set in `SecurityConfiguration` class how Spring Security gets to the Microsoft logout, for this I had to set `oidcLogoutSuccessHandler` from Microsoft, for this the session was set as invalid and all cookies and tokens were deleted from the user.  If the logout was successful, the user can simply log in again via the page. 
 
 #### Connect web client with resource server
 
-To be able to send requests to the resource server, I use the Spring WebClient. The WebClient is an interface that is the main entry point for making web requests. Since we are using OAuth 2.0 in the project, the WebClient must also work with it, so I have set WebClientConfiguration class which URL the resource server has, in addition I have rewritten the WebClient so that it can send and accept OAuth 2.0 requests. 
-So that the resource server can act as a resource server, I had to extend in the SecurityConfiguration as AadResourceServerWebSecurityConfigurerAdapter.
+To be able to send requests to the resource server, I use the Spring WebClient. The WebClient is an interface that is the main entry point for making web requests. Since we are using OAuth 2.0 in the project, the WebClient must also work with it, so I have set `WebClientConfiguration` class which URL the resource server has, in addition I have rewritten the WebClient so that it can send and accept OAuth 2.0 requests. 
+So that the resource server can act as a resource server, I had to extend in the `SecurityConfiguration` as `AadResourceServerWebSecurityConfigurerAdapter`.
 
