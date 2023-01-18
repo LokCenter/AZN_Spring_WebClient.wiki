@@ -8,7 +8,8 @@
    <li>
       <a href="#Spring-Boot">Spring Boot</a>
       <ul>
-        <li><a href="#what-is-spring-boot">What is Spring Boot</a></li>
+        <li><a href="#what-is-spring-boot">What is Spring Boot?</a></li>
+        <li><a href="#how-to-create-a-basic-spring-boot-project">How to create a basic Spring Boot project?</a></li>
       </ul>
    </li>
    <li>
