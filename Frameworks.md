@@ -4,17 +4,24 @@
   <ol>
     <li>
       <a href="#Build-With">Build With</a>
+   </li>
+   <li>
+      <a href="#Spring-Boot">Spring Boot</a>
       <ul>
-        <li><a href="#Spring-Boot">Spring Boot</a></li>
-        <li><a href="#Spring-Security">Spring Security</a></li>
+        <li><a href="#what-is-spring-boot">What is Spring Boot</a></li>
       </ul>
-    </li>
+   </li>
+   <li>
+      <a href="#Spring-Security">Spring Security</a>
+   </li>
   </ol>
-</details>
 
 ## Build With:
 
-
+* [Spring Boot](https://spring.io/projects/spring-boot)
+* [Spring Security](https://spring.io/projects/spring-security)
+* [Spring Data JPA](https://spring.io/projects/spring-data-jpa)
+* [Thymeleaf](https://www.thymeleaf.org/)
 
 ## Spring Boot
 
