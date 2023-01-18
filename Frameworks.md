@@ -14,12 +14,18 @@
    <li>
       <a href="#Spring-Security">Spring Security</a>
       <ul>
-        <li><a href="##what-is-spring-security">What is Spring Security?</a></li>
+        <li><a href="#what-is-spring-security">What is Spring Security?</a></li>
         <li><a href="#roles">Roles</a></li>
         <li>
            <a href="#microsoft-identity-platform">Microsoft identity platform</a>
         </li>
       </ul>
+   </li>
+   <li>
+    <a href="#thymeleaf">Thymeleaf</a>
+    <ul>
+        <li><a href="#what-is-thymeleaf">What is Thymeleaf?</a></li>
+    </ul>
    </li>
   </ol>
 
@@ -116,3 +122,9 @@ To be able to send requests to the resource server, I use the Spring WebClient. 
 So that the resource server can act as a resource server, I had to extend in the `SecurityConfiguration` as `AadResourceServerWebSecurityConfigurerAdapter`.
 
 <p align="right">(<a href="#top">back to top</a>)</p>
+
+## Thymeleaf
+
+### What is Thymeleaf?
+
+Thymeleaf is a Java-based template engine that is used to create dynamic web pages, it is designed to work seamlessly with the Spring Framework and other web development frameworks. It allows developers to create HTML, XML, or other markup templates using natural template syntax, which is very similar to the structure of the target document. It also provides a set of features to help with template processing, such as template caching, internationalization, and more.
