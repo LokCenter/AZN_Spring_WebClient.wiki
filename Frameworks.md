@@ -121,10 +121,10 @@ To logout I had to set in `SecurityConfiguration` class how Spring Security gets
 To be able to send requests to the resource server, I use the Spring WebClient. The WebClient is an interface that is the main entry point for making web requests. Since we are using OAuth 2.0 in the project, the WebClient must also work with it, so I have set `WebClientConfiguration` class which URL the resource server has, in addition I have rewritten the WebClient so that it can send and accept OAuth 2.0 requests. 
 So that the resource server can act as a resource server, I had to extend in the `SecurityConfiguration` as `AadResourceServerWebSecurityConfigurerAdapter`.
 
-<p align="right">(<a href="#top">back to top</a>)</p>
-
 ## Thymeleaf
 
 ### What is Thymeleaf?
 
 Thymeleaf is a Java-based template engine that is used to create dynamic web pages, it is designed to work seamlessly with the Spring Framework and other web development frameworks. It allows developers to create HTML, XML, or other markup templates using natural template syntax, which is very similar to the structure of the target document. It also provides a set of features to help with template processing, such as template caching, internationalization, and more.
+
+<p align="right">(<a href="#top">back to top</a>)</p>
