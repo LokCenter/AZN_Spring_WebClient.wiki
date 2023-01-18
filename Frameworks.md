@@ -26,6 +26,7 @@
     <ul>
         <li><a href="#what-is-thymeleaf">What is Thymeleaf?</a></li>
         <li><a href="#How-to-use-Thymeleaf">How to use Thymeleaf?</a></li>
+        <li><a href="#access-thymeleaf-data-with-javascript">Access Thymeleaf data with javascript</a></li>
     </ul>
    </li>
   </ol>
@@ -158,6 +159,18 @@ public class MyController {
 ```
 
 3. Start the application and visit `http://localhost:8880` in your web browser. You should see the message "Hello, Christian Lehnert!" displayed on the page.
+
+### Access Thymeleaf data with JavaScript.
+
+```html
+<script th:inline="javascript">
+            /*<![CDATA[*/
+            let data = /*[[${data}]]*/ null;
+
+            /*]]>*/
+</script>
+```
+
 
 
 <p align="right">(<a href="#top">back to top</a>)</p>
