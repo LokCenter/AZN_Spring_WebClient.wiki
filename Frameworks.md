@@ -39,6 +39,13 @@ OAuth 2.0 provides a secure way for users to grant third-party access to their r
 
 OAuth 2.0 uses a token-based authentication and authorization process, which means that instead of sending a user's login credentials to a server, a unique token is issued that can be used to access protected resources. This token can be passed along with each request to the service, and the service can use it to verify the user's identity and authorize access.
 
+#### Separation between web client and resource server
+
+Since I am following the OAuth 2.0 standard in the project, I decided to implement the resource server as a separate backend. I decided to do this because the separation not only brings more security, but also the development with Pure JavaScript was made possible. 
+
+#### App-Registration
+
+To use the Microsoft login, I first had to register a new app in Microsoft Azure. Since we are still using a resource server, I had to register a second app that acts as an API. After the apps were created, I had to enter the various tokens, passwords and scopes in Spring Boot.
 
 
 
