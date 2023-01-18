@@ -15,6 +15,7 @@
       <a href="#Spring-Security">Spring Security</a>
       <ul>
         <li><a href="##what-is-spring-security">What is Spring Security?</a></li>
+        <li><a href="#roles">Roles</a></li>
         <li>
            <a href="#microsoft-identity-platform">Microsoft identity platform</a>
         </li>
@@ -48,6 +49,12 @@ Spring Boot is a **Java web Framework**.
 ### What is Spring Security?
 
 Spring Security is a framework for securing Java-based applications. It provides a comprehensive security solution for Java EE-based enterprise software applications. It includes features for authentication, authorization, and access control, and can be easily integrated with other Spring-based applications. Spring Security is highly customizable and can be used to secure both web-based and non-web-based applications. It is an open-source project that is part of the Spring Framework.
+
+### Roles
+
+In Spring Security, roles are used to define the level of access that a user has to different parts of the application. Roles are typically defined as strings, such as "ADMIN", "USER", "MODERATOR", etc. Users can be assigned one or more roles, which determine what actions they are allowed to perform within the application.
+
+For example, an "ADMIN" role might have access to all parts of the application, while a "USER" role might only have access to a subset of the application's features. The specific roles and permissions can be configured in the application's security configuration.
 
 ### Microsoft identity platform
 
@@ -107,4 +114,3 @@ To logout I had to set in `SecurityConfiguration` class how Spring Security gets
 
 To be able to send requests to the resource server, I use the Spring WebClient. The WebClient is an interface that is the main entry point for making web requests. Since we are using OAuth 2.0 in the project, the WebClient must also work with it, so I have set `WebClientConfiguration` class which URL the resource server has, in addition I have rewritten the WebClient so that it can send and accept OAuth 2.0 requests. 
 So that the resource server can act as a resource server, I had to extend in the `SecurityConfiguration` as `AadResourceServerWebSecurityConfigurerAdapter`.
-
