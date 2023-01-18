@@ -138,7 +138,7 @@ docker run \
 ```
 
 #### Docker run arguments
-For any run arguments a definition can be found in [dockers official documentation.](https://docs.docker.com/engine/reference/run/)
+For most run arguments used in this project a definition can be found in [dockers official documentation](https://docs.docker.com/engine/reference/run/).
 
 Definition for all '-e' uses:
 * POSTGRES_USER = set a username for your database (if you recreate the database with existing data make sure to use the same username as on initial creation.)
