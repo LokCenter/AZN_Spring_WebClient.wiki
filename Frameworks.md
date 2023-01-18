@@ -58,3 +58,6 @@ To set certain rules in the web app e.g. who has access to the admin page, I use
 #### Logout
 
 To logout I had to set in SecurityConfiguration class how Spring Security gets to the Microsoft logout, for this I had to set oidcLogoutSuccessHandler from Microsoft, for this the session was set as invalid and all cookies and tokens were deleted from the user.  If the logout was successful, the user can simply log in again via the page. 
+
+#### Connect web client with resource server
+
