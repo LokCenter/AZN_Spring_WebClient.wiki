@@ -113,7 +113,6 @@ docker run \
 -e spring_cloud_azure_active-directory_credential_client-id=CLIENT-ID \
 -e spring_cloud_azure_active-directory_credential_client-secret=CLIENT-SECRET \
 -e spring_cloud_azure_active-directory_profile_tenant-id=TENANT-ID \
--e debug=BOOLEAN \
 -v /persistent:/app/persistent \
 -t ghcr.io/lokcenter/azn_spring_resourceserver:main
 ```
@@ -134,9 +133,21 @@ docker run \
 -e azure_activedirectory_client-id=CLIENT-ID \
 -e azure_activedirectory_client-secret=CLIENT-SECRET \
 -e azure_activedirectory_tenant-id=TENANT-ID \
--e debug=BOOLEAN \
--e logging_level_org_springframework_web=LOG-LEVEL_SPRING \
--e spring_mvc_log-request-details=BOOLEAN \
 -v /persistent:/app/persistent \
 -t ghcr.io/lokcenter/azn_spring_webclient:main
 ```
+
+#### Docker run arguments
+For any run arguments a definition can be found in [dockers official documentation.](https://docs.docker.com/engine/reference/run/)
+
+Definition for all '-e' uses:
+* POSTGRES_USER = set a username for your database (if you recreate the database with existing data make sure to use the same username as on initial creation.)
+* POSTGRES_PASSWORD = set a password for your user
+* spring_datasource_username = define the username for your database here
+* spring_datasource_password = define the password for your database here
+* spring_cloud_azure_active-directory_credential_client-id =
+* spring_cloud_azure_active-directory_credential_client-secret =
+* spring_cloud_azure_active-directory_profile_tenant-id =
+* azure_activedirectory_client-id =
+* azure_activedirectory_client-secret =
+* azure_activedirectory_tenant-id =
