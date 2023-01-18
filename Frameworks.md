@@ -47,6 +47,28 @@ Since I am following the OAuth 2.0 standard in the project, I decided to impleme
 
 To use the Microsoft login, I first had to register a new app in Microsoft Azure. Since we are still using a resource server, I had to register a second app that acts as an API. After the apps were created, I had to enter the various tokens, passwords and scopes in Spring Boot.
 
+To create a new application in Microsoft Azure, you can follow these steps:
+
+1. Log in to the Azure portal and navigate to the Azure Active Directory blade.
+
+2. Select the App registrations option from the left-hand menu.
+
+3. Click the + New registration button to create a new application.
+
+4. Enter a name for the application and select the appropriate supported account types (such as 'Accounts in this organizational directory only' or 'Accounts in any organizational directory').
+
+5. In the Redirect URI section, choose the type of application you're building, and configure the redirect URI accordingly.
+
+6. Click the Register button to create the application.
+
+7. Once the application is created, you can navigate to its settings by selecting it from the list of app registrations.
+
+8. In the settings page, you can configure various aspects of the application, such as authentication, API permissions, and more.
+
+9. You can also create a new client secret and a new client ID which will be used for authentication by the application.
+
+10. To grant the application access to resources and services, you can go to the API permissions section, select the desired API, and assign the necessary permissions to the application.
+
 #### Marry Spring Security with Azure
 
 In order to use the Microsoft login, the login had to be redirected to Microsoft. To make this possible, the Spring security configuration had to be extended with the Microsoft implementations. To do this, I had to create a SecurityConfiguration class that points to Microsoft when logging in. 
