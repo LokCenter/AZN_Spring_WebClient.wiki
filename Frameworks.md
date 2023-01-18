@@ -1,5 +1,3 @@
-Deep dive in all used Frameworks
-
 # TABLE OF CONTENTS 
 
 <details open=true>
@@ -8,17 +6,13 @@ Deep dive in all used Frameworks
       <a href="#Build-With">Build With</a>
       <ul>
         <li><a href="#Spring-Boot">Spring Boot</a></li>
+        <li><a href="#Spring-Security">Spring Security</a></li>
       </ul>
     </li>
   </ol>
 </details>
 
 # Build With:
-
-- [Spring Boot](https://spring.io/projects/spring-boot)
-- [Spring Security](https://spring.io/projects/spring-security)
-- [Spring Data JPA](https://spring.io/projects/spring-data-jpa)
-- [Thymeleaf](https://www.thymeleaf.org/)
 
 ## Spring Boot
 
