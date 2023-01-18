@@ -25,6 +25,7 @@
     <a href="#thymeleaf">Thymeleaf</a>
     <ul>
         <li><a href="#what-is-thymeleaf">What is Thymeleaf?</a></li>
+        <li><a href="#How-to-use-Thymeleaf">How to use Thymeleaf?</a></li>
     </ul>
    </li>
   </ol>
@@ -126,5 +127,37 @@ So that the resource server can act as a resource server, I had to extend in the
 ### What is Thymeleaf?
 
 Thymeleaf is a Java-based template engine that is used to create dynamic web pages, it is designed to work seamlessly with the Spring Framework and other web development frameworks. It allows developers to create HTML, XML, or other markup templates using natural template syntax, which is very similar to the structure of the target document. It also provides a set of features to help with template processing, such as template caching, internationalization, and more.
+
+### How to use Thymeleaf
+
+1. Create a template file called `index.html` in the `src/main/resources/templates` folder. This file will be used to create the web page. Here's an example of what the file might look like:
+
+```html
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Welcome</title>
+</head>
+<body>
+    <h1>Hello, {{name}}!</h1>
+</body>
+</html>
+```
+
+2. Create a controller class called `MyController.java` and use the `@Controller` annotation to mark it as a controller. In this class, you can define a method to handle a specific request and return the template file created in step 2. Here's an example of what the class might look like:
+
+```java
+@Controller
+public class MyController {
+    @GetMapping("/")
+    public String index(Model model) {
+        model.addAttribute("name", "Christian Lehnert");
+        return "index";
+    }
+}
+```
+
+3. Start the application and visit `http://localhost:8880` in your web browser. You should see the message "Hello, Christian Lehnert!" displayed on the page.
+
 
 <p align="right">(<a href="#top">back to top</a>)</p>
