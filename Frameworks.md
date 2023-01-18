@@ -1,5 +1,18 @@
 Deep dive in all used Frameworks
 
+# TABLE OF CONTENTS 
+
+<details open=true>
+  <ol>
+    <li>
+      <a href="#Build-With">Build With</a>
+      <ul>
+        <li><a href="#Spring-Boot">Spring Boot</a></li>
+      </ul>
+    </li>
+  </ol>
+</details>
+
 # Build With:
 
 - [Spring Boot](https://spring.io/projects/spring-boot)
@@ -84,4 +97,5 @@ To logout I had to set in SecurityConfiguration class how Spring Security gets t
 #### Connect web client with resource server
 
 To be able to send requests to the resource server, I use the Spring WebClient. The WebClient is an interface that is the main entry point for making web requests. Since we are using OAuth 2.0 in the project, the WebClient must also work with it, so I have set WebClientConfiguration class which URL the resource server has, in addition I have rewritten the WebClient so that it can send and accept OAuth 2.0 requests. 
-So that the resource server can act as a resource server, I had to extend in the SecurityConfiguration as AadResourceServerWebSecurityConfigurerAdapter. 
+So that the resource server can act as a resource server, I had to extend in the SecurityConfiguration as AadResourceServerWebSecurityConfigurerAdapter.
+
