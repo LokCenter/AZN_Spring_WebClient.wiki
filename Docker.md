@@ -1,3 +1,33 @@
+# CONTENTS
+
+  <ol>
+   <li>
+      <a href="#Documentation">Documentation</a>
+      <ul>
+        <li><a href="#why-docker">Why Docker</a></li>
+        <li><a href="#dockerfile">Dockerfile</a></li>
+        <li><a href="#github">GitHub</a></li>
+        <li><a href="#own-network-and-start-arguments">Own network and start arguments</a></li>
+      </ul>
+   </li>
+   <li>
+      <a href="#setup-manual">Setup manual</a>
+      <ul>
+        <li><a href="#disclaimer">Disclaimer</a></li>
+        <li><a href="#prerequisites">Prerequisites</a></li>
+        <li><a href="#networking">Networking</a></li>
+        <li><a href="#postgresql">PostgreSQL:</a></li>
+        <li><a href="#memcached">Memcached</a></li>
+        <li><a href="#project-packages">Project packages</a></li>
+        <ul>
+          <li><a href="#resource-server">Resource Server</a></li>
+          <li><a href="#web-client">Web Client</a></li>
+        </ul>
+        <li><a href="#docker-run-arguments">Docker run arguments</a></li>
+      </ul>
+   </li>
+  </ol>
+
 # Documentation
 ## Why Docker
 Docker can save a lot of time by reducing the number of problems caused by, for example, dependencies that have problems with each other. In addition, the project can be installed fairly quickly and without issues on any system running Docker, provided that the hardware requirements are met. In addition, the connections between services no longer require IP addresses, but only the names of the containers. Updates are also easier to perform, since only the containers need to be replaced, instead of having to install and update new dependencies with each update.
@@ -137,7 +167,7 @@ docker run \
 -t ghcr.io/lokcenter/azn_spring_webclient:main
 ```
 
-#### Docker run arguments
+## Docker run arguments
 For most run arguments used in this project a definition can be found in [dockers official documentation](https://docs.docker.com/engine/reference/run/).
 
 Definition for all '-e' uses:
