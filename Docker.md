@@ -16,7 +16,7 @@
         <li><a href="#disclaimer">Disclaimer</a></li>
         <li><a href="#prerequisites">Prerequisites</a></li>
         <li><a href="#networking">Networking</a></li>
-        <li><a href="#postgresql">PostgreSQL:</a></li>
+        <li><a href="#postgresql">PostgreSQL</a></li>
         <li><a href="#memcached">Memcached</a></li>
         <li><a href="#project-packages">Project packages</a></li>
         <ul>
