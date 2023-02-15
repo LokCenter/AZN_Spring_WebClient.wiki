@@ -219,3 +219,27 @@ https://sweetalert2.github.io/
 
 #### Changes:
 * Added the functionality to change the barcolor on events displayed in the calendar.
+
+## Stylesheet Frameworks
+
+### jQuery UI: DataTables
+
+* AdminDayPlan.html
+
+## Test Frameworks
+
+### JUnit5
+
+[JUnit5](https://junit.org/junit5/docs/current/user-guide/) is the latest version of the popular Java testing framework, JUnit. It provides a simple and powerful way to write and execute automated tests for Java applications.
+
+### Selenium
+
+[Selenium](https://www.selenium.dev/) was integrated into the project. However, this was much too late, so that it no longer has any use for the project at this point.
+
+### Recommended
+
+If the project is extended, it is recommended to write tests as early as possible (see Test-Driven-Development).
+
+#### jsoup
+
+[jsoup](https://jsoup.org/) is an alternative for Selenium and for some cases it is advised to use it instead of selenium.
