@@ -6,11 +6,7 @@
     <li><a href="#jquery">jQuery</a></li>
     <li><a href="#timepicker.js">timepicker.js</a></li>
     <li><a href="#sweetalert2">sweetalert2</a></li>
-    <li><a href="#daypilot">Daypilot</a>
-      <ul>
-        <li><a href="#changes">Changes</a></li>
-      </ul>
-    </li>
+    <li><a href="#daypilot">Daypilot</a></li>
   </ol>
 
 ## Axios
