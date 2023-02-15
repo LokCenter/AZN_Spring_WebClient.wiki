@@ -13,6 +13,29 @@
     </li>
   </ol>
 
+## Axios 
+
+### What is Axios?
+
+[Axios](https://axios-http.com/docs/intro) is a popular JavaScript library that provides a simple and efficient way to make HTTP requests from a web browser. It is commonly used in modern web development for performing AJAX (Asynchronous JavaScript and XML) requests, which allows for updating parts of a web page without requiring a full page refresh.
+
+Axios is built around a Promise-based API, which makes it easy to handle asynchronous requests and manage responses in a clean and concise manner. When making a request with Axios, you can use the .then() method to handle the response or the .catch() method to handle errors.
+
+#### Example:
+
+```javascript
+axios.get('https://jsonplaceholder.typicode.com/posts/1')
+  .then(function (response) {
+    // handle success
+    console.log(response.data);
+  })
+  .catch(function (error) {
+    // handle error
+    console.log(error);
+  });
+```
+In this example, the .then() method is used to handle the success case, and any errors that occur during the request will be caught by the .catch() method at the end of the chain.
+
 ## MomentJS
 
 ### What is MomentJS?
