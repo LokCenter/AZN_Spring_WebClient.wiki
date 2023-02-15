@@ -26,4 +26,4 @@ We currently have documentation on the following topics:
 
 * [Docker](https://github.com/LokCenter/AZN_Spring_WebClient/wiki/Docker)
 * [Frameworks](https://github.com/LokCenter/AZN_Spring_WebClient/wiki/Frameworks)
-* [Data Modelling](https://github.com/LokCenter/AZN_Spring_WebClient/wiki/Data-Modelling)
+* [Databases](https://github.com/LokCenter/AZN_Spring_WebClient/wiki/Databases)
