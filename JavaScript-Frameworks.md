@@ -44,7 +44,7 @@ https://github.com/jonataswalker/timepicker.js/
 https://sweetalert2.github.io/
 
 ## Daypilot
-[DayPilot](https://javascript.daypilot.org/open-source/) Lite is a free and open-source version of DayPilot - a library of calendar/scheduler UI components. It can help you build calendar, scheduling, project management and resource booking applications.
+[DayPilot Lite](https://javascript.daypilot.org/open-source/) is a free and open-source version of DayPilot - a library of calendar/scheduler UI components. It can help you build calendar, scheduling, project management and resource booking applications.
 
 ### Information
 * Version: 2022.2.384-lite
