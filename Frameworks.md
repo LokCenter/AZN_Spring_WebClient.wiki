@@ -229,6 +229,8 @@ https://sweetalert2.github.io/
 
 [JUnit5](https://junit.org/junit5/docs/current/user-guide/) is the latest version of the popular Java testing framework, JUnit. It provides a simple and powerful way to write and execute automated tests for Java applications.
 
+JUnit solves the problem of ensuring that the code written by developers is correct and performs as expected. With JUnit, developers can write test cases for their code, which are automatically executed every time they make changes, allowing them to quickly detect and fix issues before they become bigger problems. JUnit also provides a way to measure code coverage, which helps developers ensure that all parts of their code have been tested. This leads to a more robust, maintainable, and reliable codebase, which is essential for delivering high-quality software applications.
+
 ### Selenium
 
 [Selenium](https://www.selenium.dev/) was integrated into the project. However, this happended too late, so that it no longer has any use for the project at this point.
