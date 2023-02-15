@@ -182,4 +182,4 @@ Definition for all '-e' uses:
 * azure_activedirectory_client-secret = API Access Key of the registered application.
 * azure_activedirectory_tenant-id = Azure Tenant ID.
 
-For further information regarding azure authentication click [here](https://github.com/LokCenter/AZN_Spring_WebClient/wiki/Frameworks#microsoft-identity-platform)
+For further information regarding azure authentication. [Click here](https://github.com/LokCenter/AZN_Spring_WebClient/wiki/Frameworks#microsoft-identity-platform)
