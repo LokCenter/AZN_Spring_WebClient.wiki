@@ -18,9 +18,3 @@ AZN is designed to do the following:
 * Monthly overview 
 * Calendar
 * Admin Panel
-
-## Known Issues (1.x) 🚨
-
-### Fixed
-
-## Deprecated 🦴
