@@ -47,8 +47,8 @@ https://sweetalert2.github.io/
 [DayPilot](https://javascript.daypilot.org/open-source/) Lite is a free and open-source version of DayPilot - a library of calendar/scheduler UI components. It can help you build calendar, scheduling, project management and resource booking applications.
 
 ### Information
-Version: 2022.2.384-lite
-License: [Apache Software License 2.0](http://www.apache.org/licenses/LICENSE-2.0)
+* Version: 2022.2.384-lite
+* License: [Apache Software License 2.0](http://www.apache.org/licenses/LICENSE-2.0)
 
 ### Changes:
 * Added the functionality to change the barcolor on events displayed in the calendar.
