@@ -175,9 +175,9 @@ Definition for all '-e' uses:
 * POSTGRES_PASSWORD = set a password for your user
 * spring_datasource_username = define the username for your database here
 * spring_datasource_password = define the password for your database here
-* spring_cloud_azure_active-directory_credential_client-id =
-* spring_cloud_azure_active-directory_credential_client-secret =
-* spring_cloud_azure_active-directory_profile_tenant-id =
-* azure_activedirectory_client-id =
-* azure_activedirectory_client-secret =
-* azure_activedirectory_tenant-id =
+* spring_cloud_azure_active-directory_credential_client-id = Client ID to use when performing service principal authentication with Azure
+* spring_cloud_azure_active-directory_credential_client-secret = Client secret to use when performing service principal authentication with Azure
+* spring_cloud_azure_active-directory_profile_tenant-id = Azure Tenant ID
+* azure_activedirectory_client-id = Registered application ID in Azure AD
+* azure_activedirectory_client-secret = API Access Key of the registered application.
+* azure_activedirectory_tenant-id = Azure Tenant ID.
