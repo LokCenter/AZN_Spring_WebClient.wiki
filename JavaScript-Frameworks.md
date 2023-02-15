@@ -6,7 +6,11 @@
     <li><a href="#jquery">jQuery</a></li>
     <li><a href="#timepicker.js">timepicker.js</a></li>
     <li><a href="#sweetalert2">sweetalert2</a></li>
-    <li><a href="#daypilot">Daypilot</a></li>
+    <li><a href="#daypilot">Daypilot</a>
+      <ul>
+        <li><a href="#changes">Changes</a></li>
+      </ul>
+    </li>
   </ol>
 
 ## Axios
@@ -44,3 +48,11 @@ https://github.com/jonataswalker/timepicker.js/
 https://sweetalert2.github.io/
 
 ## Daypilot
+[DayPilot](https://javascript.daypilot.org/open-source/) Lite is a free and open-source version of DayPilot - a library of calendar/scheduler UI components. It can help you build calendar, scheduling, project management and resource booking applications.
+
+### Information
+Version: 2022.2.384-lite
+License: [Apache Software License 2.0](http://www.apache.org/licenses/LICENSE-2.0)
+
+### Changes:
+* Added the functionality to change the barcolor on events displayed in the calendar.
