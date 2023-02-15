@@ -171,9 +171,6 @@ public class MyController {
 ```
 
 
-
-<p align="right">(<a href="#top">back to top</a>)</p>
-
 ## JavaScript Frameworks
 
 ### Axios
@@ -243,3 +240,5 @@ If the project is extended, it is recommended to write tests as early as possibl
 #### jsoup
 
 [jsoup](https://jsoup.org/) is an alternative for Selenium and for some cases it is advised to use it instead of selenium.
+
+<p align="right">(<a href="#top">back to top</a>)</p>
