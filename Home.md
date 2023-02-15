@@ -1,9 +1,6 @@
-<ol>
-    <li><a href="#what-is-azn">What is AZN?</a></li>
-    <li><a href="#what-is-azn-for">What Is AZN For?</a></li>
-    <li><a href="#documentation">Documentation</a></li>
-</ol>
-
+1. [What is AZN?](#what-is-azn)
+1. [What is AZN for?](#what-is-azn-for)
+1. [Documentation](#documentation)
 
 ## What Is AZN?
 
