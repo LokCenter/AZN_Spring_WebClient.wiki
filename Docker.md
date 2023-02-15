@@ -1,4 +1,4 @@
-# CONTENTS
+# Contents
 1. [Documentation](#Documentation)
     1. [Why Docker?](#why-docker)
     1. [Dockerfile](#dockerfile)
