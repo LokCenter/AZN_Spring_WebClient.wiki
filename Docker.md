@@ -1,32 +1,19 @@
 # CONTENTS
-
-  <ol>
-   <li>
-      <a href="#Documentation">Documentation</a>
-      <ul>
-        <li><a href="#why-docker">Why Docker</a></li>
-        <li><a href="#dockerfile">Dockerfile</a></li>
-        <li><a href="#github">GitHub</a></li>
-        <li><a href="#own-network-and-start-arguments">Own network and start arguments</a></li>
-      </ul>
-   </li>
-   <li>
-      <a href="#setup-manual">Setup manual</a>
-      <ul>
-        <li><a href="#disclaimer">Disclaimer</a></li>
-        <li><a href="#prerequisites">Prerequisites</a></li>
-        <li><a href="#networking">Networking</a></li>
-        <li><a href="#postgresql">PostgreSQL</a></li>
-        <li><a href="#memcached">Memcached</a></li>
-        <li><a href="#project-packages">Project packages</a></li>
-        <ul>
-          <li><a href="#resource-server">Resource Server</a></li>
-          <li><a href="#web-client">Web Client</a></li>
-        </ul>
-        <li><a href="#docker-run-arguments">Docker run arguments</a></li>
-      </ul>
-   </li>
-  </ol>
+1. [Documentation](#Documentation)
+    - [Why Docker?](#why-docker)
+    - [Dockerfile](#dockerfile)
+    - [GitHub](#github)
+    - [Own network and start arguments](#own-network-and-start-arguments)
+1. [Setup manual](#setup-manual)
+    1. [Disclaimer](#disclaimer)
+    1. [Prerequisites](#prerequisites)
+    1. [Networking](#Networking)
+    1. [PostgreSQL](#PostgreSQL)
+    1. [Memcached](#Memcached)
+    1. [Project packages](#Project-packages)
+        1. [Resource Server](#Resource-Server)
+        1. [Web Client](#Web-Client)
+1. [Docker run arguments](#docker-run-arguments)
 
 # Documentation
 ## Why Docker
