@@ -21,4 +21,8 @@
     1. [sweetalert2](https://github.com/LokCenter/AZN_Spring_WebClient/wiki/Frameworks#sweetalert2)
     1. [Daypilot](https://github.com/LokCenter/AZN_Spring_WebClient/wiki/Frameworks#daypilot)
 1. [Stylesheet Frameworks](https://github.com/LokCenter/AZN_Spring_WebClient/wiki/Frameworks#Stylesheet-Frameworks)
+    1. [jQuery UI: DataTables](https://github.com/LokCenter/AZN_Spring_WebClient/wiki/Frameworks#jquery-ui-datatables)
 1. [Test Frameworks](https://github.com/LokCenter/AZN_Spring_WebClient/wiki/Frameworks#Test-Frameworks)
+    1. [JUnit5](https://github.com/LokCenter/AZN_Spring_WebClient/wiki/Frameworks#junit5)
+    1. [Selenium](https://github.com/LokCenter/AZN_Spring_WebClient/wiki/Frameworks#selenium)
+    1. [Recommended](https://github.com/LokCenter/AZN_Spring_WebClient/wiki/Frameworks#recommended)
