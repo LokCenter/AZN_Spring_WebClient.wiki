@@ -14,7 +14,7 @@ The AZN is an app to manage the time sheet, vacation and other things.
 AZN is designed to do the following:
 
 * Manage working time
-* Manage vacation, Holidays, GLAZ, School, etc.
+* Manage vacation, holidays, GLAZ, school, etc.
 * Annual overview 
 * Monthly overview 
 * Calendar
