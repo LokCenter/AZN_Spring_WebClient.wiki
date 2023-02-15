@@ -14,4 +14,4 @@ The AZN is an app to manage the time sheet, vacation and other things.
 
 ### Fixed
 
-### Deprecated 🦴
+## Deprecated 🦴
