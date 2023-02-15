@@ -1,9 +1,9 @@
 # CONTENTS
 1. [Documentation](#Documentation)
-    - [Why Docker?](#why-docker)
-    - [Dockerfile](#dockerfile)
-    - [GitHub](#github)
-    - [Own network and start arguments](#own-network-and-start-arguments)
+    1. [Why Docker?](#why-docker)
+    1. [Dockerfile](#dockerfile)
+    1. [GitHub](#github)
+    1. [Own network and start arguments](#own-network-and-start-arguments)
 1. [Setup manual](#setup-manual)
     1. [Disclaimer](#disclaimer)
     1. [Prerequisites](#prerequisites)
