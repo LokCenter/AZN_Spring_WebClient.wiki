@@ -231,7 +231,7 @@ https://sweetalert2.github.io/
 
 ### Selenium
 
-[Selenium](https://www.selenium.dev/) was integrated into the project. However, this was much too late, so that it no longer has any use for the project at this point.
+[Selenium](https://www.selenium.dev/) was integrated into the project. However, this happended too late, so that it no longer has any use for the project at this point.
 
 ### Recommended
 
