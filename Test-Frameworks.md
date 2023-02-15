@@ -27,4 +27,4 @@
 If the project is extended, it is recommended to write tests as early as possible (see Test-Driven-Development).
 
 ### jsoup
-[jsoup](https://jsoup.org/) is an alternative for Selenium and for some cases it is advised to use it instead of selenium.
+[jsoup](https://jsoup.org/) is an alternative for Selenium and in some cases it is advised to use it instead of selenium.
