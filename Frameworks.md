@@ -206,6 +206,11 @@ In this example, the .then() method is used to handle the success case, and any 
 
 #### Changes:
 * Added the functionality to change the barcolor on events displayed in the calendar.
+* Changed the cell height.
+* Adjusted the appearance of the modal (not in use because creating another modal from the ground up fit the project's needs better).
+* Adjusted the header colors.
+* Changed the background color of the calendar cells to differentiate between weekdays and weekend.
+* Added a class which changes the background color of cells.
 
 ## Test Frameworks
 
