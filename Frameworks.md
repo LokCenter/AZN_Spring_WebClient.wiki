@@ -17,11 +17,7 @@
     1. [Axios](https://github.com/LokCenter/AZN_Spring_WebClient/wiki/Frameworks#axios)
     1. [MomentJS](https://github.com/LokCenter/AZN_Spring_WebClient/wiki/Frameworks#momentjs)
     1. [jQuery](https://github.com/LokCenter/AZN_Spring_WebClient/wiki/Frameworks#jquery)
-    1. [timepicker.js](https://github.com/LokCenter/AZN_Spring_WebClient/wiki/Frameworks#timepickerjs)
-    1. [sweetalert2](https://github.com/LokCenter/AZN_Spring_WebClient/wiki/Frameworks#sweetalert2)
     1. [Daypilot](https://github.com/LokCenter/AZN_Spring_WebClient/wiki/Frameworks#daypilot)
-1. [Stylesheet Frameworks](https://github.com/LokCenter/AZN_Spring_WebClient/wiki/Frameworks#Stylesheet-Frameworks)
-    1. [jQuery UI: DataTables](https://github.com/LokCenter/AZN_Spring_WebClient/wiki/Frameworks#jquery-ui-datatables)
 1. [Test Frameworks](https://github.com/LokCenter/AZN_Spring_WebClient/wiki/Frameworks#Test-Frameworks)
     1. [JUnit5](https://github.com/LokCenter/AZN_Spring_WebClient/wiki/Frameworks#junit5)
     1. [Selenium](https://github.com/LokCenter/AZN_Spring_WebClient/wiki/Frameworks#selenium)
@@ -201,12 +197,6 @@ In this example, the .then() method is used to handle the success case, and any 
 
 [jQuery](https://jquery.com/) is a fast, small, and feature-rich JavaScript library designed to simplify client-side scripting of HTML. jQuery simplifies the process of manipulating HTML documents, handling events, animating elements, and communicating with a server.
 
-### timepicker.js
-https://github.com/jonataswalker/timepicker.js/
-
-### sweetalert2
-https://sweetalert2.github.io/
-
 ### Daypilot
 [DayPilot Lite](https://javascript.daypilot.org/open-source/) is a free and open-source version of DayPilot - a library of calendar/scheduler UI components. It can help you build calendar, scheduling, project management and resource booking applications.
 
@@ -216,12 +206,6 @@ https://sweetalert2.github.io/
 
 #### Changes:
 * Added the functionality to change the barcolor on events displayed in the calendar.
-
-## Stylesheet Frameworks
-
-### jQuery UI: DataTables
-
-* AdminDayPlan.html
 
 ## Test Frameworks
 
