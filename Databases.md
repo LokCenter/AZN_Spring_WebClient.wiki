@@ -29,4 +29,4 @@ PostgreSQL solves the problem of managing and storing large amounts of structure
 
 ## Important information
 
-In the Database 'target time' is named 'school'.
+In the Database 'sollzeit' is named 'school'.
