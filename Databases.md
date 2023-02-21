@@ -5,7 +5,7 @@
 1. [PostgreSQL](#postgresql)
     1. [What problem does PostgreSQL solve?](#what-problem-does-postgressql-solve)
     1. [Data Modeling](#data-modeling)
-1. [Important Information](#important-information)
+1. [Important information](#important-information)
 
 ## Memcached
 
@@ -27,4 +27,4 @@ PostgreSQL solves the problem of managing and storing large amounts of structure
 
 ### Data Modeling
 
-## Important Information
+## Important information
