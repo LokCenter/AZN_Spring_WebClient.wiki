@@ -28,3 +28,5 @@ PostgreSQL solves the problem of managing and storing large amounts of structure
 ### Data Modeling
 
 ## Important information
+
+In the Database 'target time' is named 'school'.
