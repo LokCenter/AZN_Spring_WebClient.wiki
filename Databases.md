@@ -27,4 +27,4 @@ PostgreSQL solves the problem of managing and storing large amounts of structure
 
 ### Data Modeling
 
-## Import Information
+## Important Information
