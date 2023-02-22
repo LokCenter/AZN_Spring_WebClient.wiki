@@ -122,6 +122,7 @@ Set your values for the specified variables and then start the resource server
 ```sh
 docker run \
 -d \
+-p 8881:8881 \
 --restart unless-stopped \
 --network azn \
 --name aznrserver \
