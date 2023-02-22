@@ -51,15 +51,15 @@ The default's table is used to store default values.  This table is used when a 
 
 #### general_vacation
 
-The general_vacation table is used to store vacation days and holidays.The general_vacation table is independent of other tables.
+The general_vacation table is used to store vacation days and holidays. The general_vacation table is independent of other tables.
 
 #### user_info
 
-x
+The table user_info is used to store values like vacations for one or more years. With the table user_info, the type Hstore is used several times to simulate a Java Map.
 
 #### users
 
-x
+The users table is used to store user related data. A new user is added after his first login.  With the table users, the type Hstore is used to store all Microsoft app roles. 
 
 #### month_plan
 
