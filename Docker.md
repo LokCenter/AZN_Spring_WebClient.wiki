@@ -47,7 +47,7 @@ Create a new user-defined bridge network in order to be able to use aliases inst
 ```sh
 docker network create azn
 ```
-## ProstgreSQL
+## PostgreSQL
 
 Get docker image
 ```sh
