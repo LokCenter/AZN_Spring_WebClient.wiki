@@ -63,11 +63,11 @@ The users table is used to store user related data. A new user is added after hi
 
 #### month_plan
 
-x
+The month_plan table is used to accept or reject month plans submitted by users. 
 
 #### requests
 
-x
+The requests table is used to request Vacation and GLAZ. 
 
 #### work_time
 
