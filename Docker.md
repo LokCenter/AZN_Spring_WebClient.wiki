@@ -88,6 +88,10 @@ Set ownership of database azn to user azn
 ```psql
 alter database azn OWNER TO azn ;
 ```
+Connect to azn
+```psql
+\c azn
+```
 Enable PostgreSQL hstore extension
 ```psql
 CREATE EXTENSION hstore;
