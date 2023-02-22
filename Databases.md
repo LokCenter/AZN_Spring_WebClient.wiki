@@ -4,7 +4,18 @@
    1. [How we used Memcached in our project](#how-we-used-memcached-in-our-project)
 1. [PostgreSQL](#postgresql)
     1. [What problem does PostgreSQL solve?](#what-problem-does-postgressql-solve)
+    1. [hstore](#hstore)
     1. [Data Modeling](#data-modeling)
+        1. [defaults](#defaults)
+        1. [general_vacation](#general_vacation)
+        1. [user_info](#user_info)
+        1. [users](#users)
+        1. [month_plan](#month_plan)
+        1. [requests](#requests)
+        1. [work_time](#work_time)
+        1. [day_plan_data](#day_plan_data)
+        1. [balance](#balance)
+        1. [messages](#messages)
 1. [Important information](#important-information)
 
 ## Memcached
@@ -25,7 +36,53 @@ Memcached is a distributed system, which means that it can be scaled horizontall
 
 PostgreSQL solves the problem of managing and storing large amounts of structured and unstructured data in a way that is efficient, reliable, and scalable. It provides a way to organize, retrieve, and manipulate data in a way that can be easily queried and analyzed. It is particularly useful for applications that require a high degree of data integrity and consistency, such as financial systems, e-commerce websites, and scientific research databases. PostgreSQL also provides features for data replication, load balancing, and automatic failover, which make it suitable for use in high-availability and fault-tolerant systems. Overall, PostgreSQL helps organizations to manage their data effectively, and to make informed decisions based on the insights that can be derived from that data.
 
+### hstore
+
+x
+
 ### Data Modeling
+
+![AZN](https://user-images.githubusercontent.com/41156394/220555497-e59d93e1-2278-4d8a-8826-c82f025ed6c9.png)
+
+#### defaults
+
+x
+
+#### general_vacation
+
+x
+
+#### user_info
+
+x
+
+#### users
+
+x
+
+#### month_plan
+
+x
+
+#### requests
+
+x
+
+#### work_time
+
+x
+
+#### day_plan_data
+
+x
+
+#### balance
+
+x
+
+#### messages
+
+x
 
 ## Important information
 
