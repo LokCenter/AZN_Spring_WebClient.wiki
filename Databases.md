@@ -47,11 +47,11 @@ Hstore provides fast and efficient lookups, and its compact binary representatio
 
 #### defaults
 
-The defaults table is used to store default values.  This table is used when a new user is created to get vacation days and target time. The defaults table is independent from other tables.
+The default's table is used to store default values.  This table is used when a new user is created to get vacation days and target time. The default's table is independent of other tables.
 
 #### general_vacation
 
-x
+The general_vacation table is used to store vacation days and holidays.The general_vacation table is independent of other tables.
 
 #### user_info
 
