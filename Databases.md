@@ -28,6 +28,8 @@ Memcached is a distributed system, which means that it can be scaled horizontall
 
 ### How we used Memcached in our project
 
+We use Memcached to cache not finished DayPlanData objects to reduce Database read/writes. Each item is cached for only 12 hours. 
+
 ## PostgreSQL
 
 [PostgreSQL](https://www.postgresql.org/) is an open-source, object-relational database management system that uses and extends the SQL language. It is known for its reliability, robustness, and adherence to SQL standards, and is used by many large organizations, particularly in the scientific and academic communities. PostgreSQL can handle a wide variety of data types and supports complex queries and data analysis.
