@@ -71,19 +71,19 @@ The requests table is used to request Vacation and GLAZ.
 
 #### work_time
 
-x
+The work_time table is used to store the working hours of each user. A user can have several working times. 
 
 #### day_plan_data
 
-x
+The day_plan_data table is used to store the daily data of users. 
 
 #### balance
 
-x
+The balance table is used to store the balance time for each year by user
 
 #### messages
 
-x
+The messages table is used to store messages. 
 
 ## Important information
 
