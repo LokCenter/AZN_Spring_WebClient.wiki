@@ -38,7 +38,8 @@ PostgreSQL solves the problem of managing and storing large amounts of structure
 
 ### hstore
 
-x
+Hstore is a data type in PostgreSQL that allows users to store key-value pairs as a single value within a database column. It is a convenient way to store unstructured or semi-structured data without requiring a schema, as the keys and values can vary from one row to another. 
+Hstore provides fast and efficient lookups, and its compact binary representation can also save storage space. Also, hstore provides fast and efficient lookups, and its compact binary representation can also save storage space. 
 
 ### Data Modeling
 
