@@ -190,7 +190,7 @@ docker run \
 ## Docker run arguments
 For most run arguments used in this project a definition can be found in [dockers official documentation](https://docs.docker.com/engine/reference/run/).
 
-Definition for all '-e' uses:
+Definition for the majority '-e' uses:
 * POSTGRES_USER = set a username for your database (if you recreate the database with existing data make sure to use the same username as on initial creation.)
 * POSTGRES_PASSWORD = set a password for your user
 * spring_datasource_username = define the username for your database here
