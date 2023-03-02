@@ -181,7 +181,7 @@ docker run \
 -e server_ssl_keyStoreType=PKCS12 \
 -e server_ssk_keyAlias=ALIAS \
 -e server_ssl_enabled=true \
--e azure_activedirectory_authorization_clients_MSApplicationWebCllient_scopes="openid, profile, User.Read, api://MSApplicationRessourceServer/UserApi.Read, api://MSApplicationRessourceServer/UserApi.Write" \
+-e azure_activedirectory_authorization_clients_MSApplicationWebClient_scopes="openid, profile, User.Read, api://MSApplicationRessourceServer/UserApi.Read, api://MSApplicationRessourceServer/UserApi.Write" \
 -v /PATH_TO_SSL:/app/persistent \
 -t ghcr.io/lokcenter/azn_spring_webclient:main
 ```
