@@ -12,6 +12,7 @@
     1. [Memcached](#Memcached)
     1. [Project packages](#Project-packages)
         1. [Resource Server](#Resource-Server)
+        1. [Web Client without SSL](#Web-Client-Without-SSL)
         1. [Web Client](#Web-Client)
 1. [Docker run arguments](#docker-run-arguments)
 
@@ -126,20 +127,19 @@ Set your values for the specified variables and then start the resource server
 ```sh
 docker run \
 -d \
--p 8881:8881 \
 --restart unless-stopped \
 --network azn \
 --name aznrserver \
--e spring_datasource_username=USERNAME \
+-e spring_datasource_username=azn \
 -e spring_datasource_password=PASSWORD \
 -e spring_cloud_azure_active-directory_credential_client-id=CLIENT-ID \
 -e spring_cloud_azure_active-directory_credential_client-secret=CLIENT-SECRET \
 -e spring_cloud_azure_active-directory_profile_tenant-id=TENANT-ID \
--v /rserver_persistent:/app/persistent \
+-e spring_cloud_azure_active-directory_app-id-url=api://MSAPPLICATION \
 -t ghcr.io/lokcenter/azn_spring_resourceserver:main
 ```
 
-### Web Client
+### Web Client without SSL
 Get docker image
 ```sh
 docker pull ghcr.io/lokcenter/azn_spring_webclient:main
@@ -152,12 +152,40 @@ docker run \
 --restart unless-stopped \
 --name aznwserver \
 --network azn \
+-e server_port=8880 \
 -e azure_activedirectory_client-id=CLIENT-ID \
 -e azure_activedirectory_client-secret=CLIENT-SECRET \
 -e azure_activedirectory_tenant-id=TENANT-ID \
--v /wserver_persistent:/app/persistent \
 -t ghcr.io/lokcenter/azn_spring_webclient:main
 ```
+
+### Web Client with SSL
+Get docker image
+```sh
+docker pull ghcr.io/lokcenter/azn_spring_webclient:main
+```
+Set your values for the specified variables and then start the web client
+```sh
+docker run \
+-d \
+-p 443:443 \
+--restart unless-stopped \
+--name aznwserver \
+--network azn \
+-e server_port=443 \
+-e azure_activedirectory_client-id=CLIENT-ID \
+-e azure_activedirectory_client-secret=CLIENT-SECRET \
+-e azure_activedirectory_tenant-id=TENANT-ID \
+-e server_ssl_key-store=/app/persistent/SSL_CERTIFICATE.p12 \
+-e server_ssl_key-store-password=PASSWORD \
+-e server_ssl_keyStoreType=PKCS12 \
+-e server_ssk_keyAlias=ALIAS \
+-e server_ssl_enabled=true \
+-e azure_activedirectory_authorization_clients_MSApplicationWebCllient_scopes="openid, profile, User.Read, api://MSApplicationRessourceServer/UserApi.Read, api://MSApplicationRessourceServer/UserApi.Write" \
+-v /PATH_TO_SSL:/app/persistent \
+-t ghcr.io/lokcenter/azn_spring_webclient:main
+```
+
 
 ## Docker run arguments
 For most run arguments used in this project a definition can be found in [dockers official documentation](https://docs.docker.com/engine/reference/run/).
@@ -169,9 +197,16 @@ Definition for all '-e' uses:
 * spring_datasource_password = define the password for your database here
 * spring_cloud_azure_active-directory_credential_client-id = Client ID to use when performing service principal authentication with Azure
 * spring_cloud_azure_active-directory_credential_client-secret = Client secret to use when performing service principal authentication with Azure
+* spring_cloud_azure_active-directory_app-id-url = MS App the Ressource Server should use
 * spring_cloud_azure_active-directory_profile_tenant-id = Azure Tenant ID
+* server_port = Port the server should listen on
 * azure_activedirectory_client-id = Registered application ID in Azure AD
 * azure_activedirectory_client-secret = API Access Key of the registered application.
 * azure_activedirectory_tenant-id = Azure Tenant ID.
+* server_ssl_key-store = Path to SSL Certificate inside the project (should not be changed)
+* server_ssl_key-store-password = password that was used for the SSL_certificate
+* server_ssl_keyStoreType = Store type of the SSL-Certificate (Recommended is PKCS12)
+* server_ssk_keyAlias = Alias set for the SSL-Certificate
+* server_ssl_enabled = Enforce the use of SSL
 
 For further information regarding azure authentication. [Click here](https://github.com/LokCenter/AZN_Spring_WebClient/wiki/Frameworks#microsoft-identity-platform)
