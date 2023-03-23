@@ -13,7 +13,7 @@
     1. [Project packages](#Project-packages)
         1. [Resource Server](#Resource-Server)
         1. [Web Client without SSL](#Web-Client-Without-SSL)
-        1. [Web Client](#Web-Client)
+        1. [Web Client with SSL](#Web-Client-with-ssl)
 1. [Docker run arguments](#docker-run-arguments)
 
 # Documentation
