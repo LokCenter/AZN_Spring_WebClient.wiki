@@ -168,6 +168,7 @@ Set your values for the specified variables and then start the web client
 docker run \
 -d \
 -p 443:443 \
+-p 80:80 \
 --restart unless-stopped \
 --name aznwserver \
 --network azn \
