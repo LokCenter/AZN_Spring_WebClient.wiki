@@ -135,7 +135,6 @@ docker run \
 -e spring_cloud_azure_active-directory_credential_client-id=CLIENT-ID \
 -e spring_cloud_azure_active-directory_credential_client-secret=CLIENT-SECRET \
 -e spring_cloud_azure_active-directory_profile_tenant-id=TENANT-ID \
--e spring_cloud_azure_active-directory_app-id-url=api://MSAPPLICATION \
 -t ghcr.io/lokcenter/azn_spring_resourceserver:main
 ```
 
@@ -173,6 +172,8 @@ docker run \
 --name aznwserver \
 --network azn \
 -e server_port=443 \
+-e server_port_http=80 \
+-e spring_profiles_active=prod \
 -e azure_activedirectory_client-id=CLIENT-ID \
 -e azure_activedirectory_client-secret=CLIENT-SECRET \
 -e azure_activedirectory_tenant-id=TENANT-ID \
@@ -181,7 +182,6 @@ docker run \
 -e server_ssl_keyStoreType=PKCS12 \
 -e server_ssk_keyAlias=ALIAS \
 -e server_ssl_enabled=true \
--e azure_activedirectory_authorization_clients_MSApplicationWebClient_scopes="openid, profile, User.Read, api://MSApplicationRessourceServer/UserApi.Read, api://MSApplicationRessourceServer/UserApi.Write" \
 -v /PATH_TO_SSL:/app/persistent \
 -t ghcr.io/lokcenter/azn_spring_webclient:main
 ```
