@@ -9,11 +9,17 @@
     1. [Prerequisites](#prerequisites)
     1. [Networking](#Networking)
     1. [PostgreSQL](#PostgreSQL)
+        1. [Setup without backup](#Setup-without-backup)
+            1. [Setup database](#Setup-database)
+            1. [Enable backups](#enable-backups)
+        1. [Setup from backup](#Setup-from-backup)
+        1. [Backup automation](#Backup-automation)
     1. [Memcached](#Memcached)
     1. [Project packages](#Project-packages)
         1. [Resource Server](#Resource-Server)
-        1. [Web Client without SSL](#Web-Client-Without-SSL)
-        1. [Web Client with SSL](#Web-Client-with-ssl)
+        1. [Web Client](#Web-Client)
+            1. [Without SSL](#Without-SSL)
+            1. [With SSL](#with-ssl)
 1. [Docker run arguments](#docker-run-arguments)
 
 # Documentation
@@ -54,6 +60,7 @@ Get docker image
 ```sh
 docker pull postgres
 ```
+### Setup without backup
 Start container
 ```sh
 docker run \
@@ -63,55 +70,125 @@ docker run \
 -e POSTGRES_USER=postgres \
 -e POSTGRES_PASSWORD=PASSWORD \
 --name postgres \
--v /postgres:/var/lib/postgresql/data \
+-v /postgres/data:/var/lib/postgresql/data \
+-v /postgres/backup_wal:/backup_wal \
+-v /postgres/basebackup:/basebackup \
 -d postgres
 ```
-
-#### On initial setup
-
-Enter psql
+#### Setup database
+1. Enter psql
 ```sh
 docker exec -it postgres psql -U postgres
 ```
-Create user azn
+1. Create user azn
 ```psql
 create user azn with password 'PASSWORD' ;
 ```
-Create database azn
+1. Create database azn
 ```psql
 create database azn ;
 ```
-Grant all permission of database azn to user azn
+1. Grant all permission of database azn to user azn
 ```psql
 GRANT ALL ON DATABASE azn TO azn ;
 ```
-Set ownership of database azn to user azn
+1. Set ownership of database azn to user azn
 ```psql
 alter database azn OWNER TO azn ;
 ```
-Connect to azn
+1. Connect to azn
 ```psql
 \c azn
 ```
-Enable PostgreSQL hstore extension
+1. Enable PostgreSQL hstore extension
 ```psql
 CREATE EXTENSION hstore;
 ```
+
+#### Enable backups
+
+1. Enter the bash of the Container and change the owner of '/backup_wal' and '/basebackup' to postgres
+    ```sh
+    docker exec -it postgres bash
+    chown -R postgres:postgres /basebackup
+    chown -R postgres:postgres /backup_wal
+    ```
+1. Exit and stop the container
+1. Change the following properties in postgresql.conf
+    ```sh
+    wal_level = replica
+    #max_wal_size = 1GB
+    #min_wal_size = 80MB
+    archive_mode = on
+    archive_command = 'test ! -f /backup_wal/%f && cp %p /backup_wal/%f'
+    archive_timeout = 3600
+    ```
+1. Start the container
+1. Base updates can be made with the pg_basebackup command or [automate it](#Backup-automation).
+
+### Setup from backup
+
+1. Start Container
+    ```sh
+    docker run \
+    --detach \
+    --restart unless-stopped \
+    --network azn \
+    -e POSTGRES_USER=postgres \
+    -e POSTGRES_PASSWORD=PASSWORD \
+    --name postgres \
+    -v /postgres/data:/var/lib/postgresql/data \
+    -v /postgres/backup_wal:/backup_wal \
+    -v /postgres/basebackup:/basebackup \
+    -d postgres
+    ```
+1. Put all your WAL files since the creation of the backup into '/postgres/backup_wal/' with the **original timestamp**
+1. Enter the bash of the Container and change the owner of '/backup_wal' and '/basebackup' and all its contents to postgres
+    ```sh
+    docker exec -it postgres bash
+    chown -R postgres:postgres /basebackup
+    chown -R postgres:postgres /backup_wal
+    ```
+1. Exit and stop the container
+1. Wipe all files from '/postgres/data'
+1. Unpack and copy the backup into the directory
+    ```sh
+    tar -xvf /PATH-TO-BACKUP/base.tar.gz -C /postgres/data/
+    tar -xvf /PATH-TO-BACKUP/pg_wal.tar.gz -C /postgres/data/pg_wal/
+    cp /PATH-TO-BACKUP/backup_manifest /postgres/data/
+    ```
+1. Change in postgresql.conf
+    ```sh
+    restore_command = 'cp /backup_wal/%f %p'
+    ```
+1. Add a empty file named 'recovery.signal' to '/postgres/data/'
+1. Start the container
+
+### Backup automation
+
+Write the following script into a bash file and schedule it with crontab to be executed every month.
+```sh
+DATE="$(date +"%Y-%m-%d_%H:%M")"
+screen -AmdS Backup docker exec -it postgres pg_basebackup -U postgres -D /basebackup/$DATE -Ft -z -Xs -P
+find /postgres/basebackup/* -type d -mmin +86400 -exec rm -rf {} \;
+find /postgres/backup_wal/* -type f -mmin +86400 -exec rm -rf {} \;
+```
+
 ## Memcached
 
-Get docker image
-```sh
-docker pull memcached
-```
-Start container
-```sh
-docker run \
---detach \
---restart unless-stopped \
---network azn \
---name memcached \
--d memcached
-```
+1. Get docker image
+    ```sh
+    docker pull memcached
+    ```
+1. Start container
+    ```sh
+    docker run \
+    --detach \
+    --restart unless-stopped \
+    --network azn \
+    --name memcached \
+    -d memcached
+    ```
 
 ## Project packages
 Login to github via docker
@@ -119,30 +196,32 @@ Login to github via docker
 docker login ghcr.io -u USERNAME -p PASSWORD
 ```
 ### Resource Server
-Get docker image
-```sh
-docker pull ghcr.io/lokcenter/azn_spring_resourceserver:main
-```
-Set your values for the specified variables and then start the resource server
-```sh
-docker run \
--d \
---restart unless-stopped \
---network azn \
---name aznrserver \
--e spring_datasource_username=azn \
--e spring_datasource_password=PASSWORD \
--e spring_cloud_azure_active-directory_credential_client-id=CLIENT-ID \
--e spring_cloud_azure_active-directory_credential_client-secret=CLIENT-SECRET \
--e spring_cloud_azure_active-directory_profile_tenant-id=TENANT-ID \
--t ghcr.io/lokcenter/azn_spring_resourceserver:main
+1. Get docker image
+    ```sh
+    docker pull ghcr.io/lokcenter/azn_spring_resourceserver:main
+    ```
+1. Set your values for the specified variables and then start the resource server
+    ```sh
+    docker run \
+  -d \
+  --restart unless-stopped \
+  --network azn \
+  --name aznrserver \
+  -e spring_datasource_username=azn \
+  -e spring_datasource_password=PASSWORD \
+  -e spring_cloud_azure_active-directory_credential_client-id=CLIENT-ID \
+  -e spring_cloud_azure_active-directory_credential_client-secret=CLIENT-SECRET \
+  -e spring_cloud_azure_active-directory_profile_tenant-id=TENANT-ID \
+  -t ghcr.io/lokcenter/azn_spring_resourceserver:main
 ```
 
-### Web Client without SSL
+### Web Client
 Get docker image
 ```sh
 docker pull ghcr.io/lokcenter/azn_spring_webclient:main
 ```
+
+#### Without SSL
 Set your values for the specified variables and then start the web client
 ```sh
 docker run \
@@ -158,11 +237,8 @@ docker run \
 -t ghcr.io/lokcenter/azn_spring_webclient:main
 ```
 
-### Web Client with SSL
-Get docker image
-```sh
-docker pull ghcr.io/lokcenter/azn_spring_webclient:main
-```
+#### With SSL
+
 Set your values for the specified variables and then start the web client
 ```sh
 docker run \
