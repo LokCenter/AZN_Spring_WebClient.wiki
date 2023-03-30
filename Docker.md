@@ -196,6 +196,7 @@ Login to github via docker
 docker login ghcr.io -u USERNAME -p PASSWORD
 ```
 ### Resource Server
+
 1. Get docker image
     ```sh
     docker pull ghcr.io/lokcenter/azn_spring_resourceserver:main
@@ -203,17 +204,17 @@ docker login ghcr.io -u USERNAME -p PASSWORD
 1. Set your values for the specified variables and then start the resource server
     ```sh
     docker run \
-  -d \
-  --restart unless-stopped \
-  --network azn \
-  --name aznrserver \
-  -e spring_datasource_username=azn \
-  -e spring_datasource_password=PASSWORD \
-  -e spring_cloud_azure_active-directory_credential_client-id=CLIENT-ID \
-  -e spring_cloud_azure_active-directory_credential_client-secret=CLIENT-SECRET \
-  -e spring_cloud_azure_active-directory_profile_tenant-id=TENANT-ID \
-  -t ghcr.io/lokcenter/azn_spring_resourceserver:main
-```
+    -d \
+    --restart unless-stopped \
+    --network azn \
+    --name aznrserver \
+    -e spring_datasource_username=azn \
+    -e spring_datasource_password=PASSWORD \
+    -e spring_cloud_azure_active-directory_credential_client-id=CLIENT-ID \
+    -e spring_cloud_azure_active-directory_credential_client-secret=CLIENT-SECRET \
+    -e spring_cloud_azure_active-directory_profile_tenant-id=TENANT-ID \
+    -t ghcr.io/lokcenter/azn_spring_resourceserver:main
+    ```
 
 ### Web Client
 Get docker image
