@@ -76,34 +76,35 @@ docker run \
 -d postgres
 ```
 #### Setup database
+
 1. Enter psql
-```sh
-docker exec -it postgres psql -U postgres
-```
+    ```sh
+    docker exec -it postgres psql -U postgres
+    ```
 1. Create user azn
-```psql
-create user azn with password 'PASSWORD' ;
-```
+    ```psql
+    create user azn with password 'PASSWORD' ;
+    ```
 1. Create database azn
-```psql
-create database azn ;
-```
+    ```psql
+    create database azn ;
+    ```
 1. Grant all permission of database azn to user azn
-```psql
-GRANT ALL ON DATABASE azn TO azn ;
-```
+    ```psql
+    GRANT ALL ON DATABASE azn TO azn ;
+    ```
 1. Set ownership of database azn to user azn
-```psql
-alter database azn OWNER TO azn ;
-```
+    ```psql
+    alter database azn OWNER TO azn ;
+    ```
 1. Connect to azn
-```psql
-\c azn
-```
+    ```psql
+    \c azn
+    ```
 1. Enable PostgreSQL hstore extension
-```psql
-CREATE EXTENSION hstore;
-```
+    ```psql
+    CREATE EXTENSION hstore;
+    ```
 
 #### Enable backups
 
