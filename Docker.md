@@ -167,7 +167,7 @@ docker run \
 
 ### Backup automation
 
-Write the following script into a bash file and schedule it with crontab to be executed every month.
+Write the following script into a bash file and schedule it with crontab to be executed every 30 days.
 ```sh
 DATE="$(date +"%Y-%m-%d_%H:%M")"
 screen -AmdS Backup docker exec -it postgres pg_basebackup -U postgres -D /basebackup/$DATE -Ft -z -Xs -P
