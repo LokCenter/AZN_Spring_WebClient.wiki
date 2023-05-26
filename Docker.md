@@ -214,6 +214,12 @@ docker login ghcr.io -u USERNAME -p PASSWORD
     -e spring_cloud_azure_active-directory_credential_client-id=CLIENT-ID \
     -e spring_cloud_azure_active-directory_credential_client-secret=CLIENT-SECRET \
     -e spring_cloud_azure_active-directory_profile_tenant-id=TENANT-ID \
+    -e spring_mail_host=smtp.office365.com \
+    -e spring_mail_port=587 \
+    -e spring_mail_username=EMAIL \
+    -e spring_mail_password=PASSWORD \
+    -e spring_mail_properties_mail_smtp_auth=true \
+    -e spring_mail_properties_mail_smtp_starttls_enable=true \
     -t ghcr.io/lokcenter/azn_spring_resourceserver:main
     ```
 
