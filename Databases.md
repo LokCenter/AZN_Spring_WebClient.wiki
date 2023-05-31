@@ -28,7 +28,7 @@ Memcached is a distributed system, which means that it can be scaled horizontall
 
 ### How we used Memcached in our project
 
-We use Memcached to cache not finished DayPlanData objects to reduce Database read/writes. Each item is cached for only 12 hours. 
+We use Memcached to cache not finished DayPlanData objects to reduce Database read/writes. Each item is cached for only 24 hours. 
 
 ## PostgreSQL
 
