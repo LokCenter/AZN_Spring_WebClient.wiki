@@ -293,11 +293,11 @@ Definition for the majority '-e' uses:
 * server_ssl_keyStoreType = Store type of the SSL-Certificate (Recommended is PKCS12)
 * server_ssk_keyAlias = Alias set for the SSL-Certificate
 * server_ssl_enabled = Enforce the use of SSL
-* spring_mail_host = x
-* spring_mail_port = x
-* spring_mail_username = x
-* spring_mail_password = x
-* spring_mail_properties_mail_smtp_auth = x
-* spring_mail_properties_mail_smtp_starttls_enable = x
+* spring_mail_host = stores the host address for the Spring Framework's email server configuration
+* spring_mail_port = variable stores the port number for the Spring Framework's email server configuration
+* spring_mail_username = variable for the email 
+* spring_mail_password = variable for the password
+* spring_mail_properties_mail_smtp_auth = true
+* spring_mail_properties_mail_smtp_starttls_enable = true
 
 For further information regarding azure authentication. [Click here](https://github.com/LokCenter/AZN_Spring_WebClient/wiki/Frameworks#microsoft-identity-platform)
