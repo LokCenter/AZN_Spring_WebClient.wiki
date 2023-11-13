@@ -55,7 +55,7 @@ Spring Security is a framework for securing Java-based applications. It provides
 
 #### Roles
 
-In Spring Security, roles are used to define the level of access that a user has to different parts of the application. Roles are typically defined as strings, such as "ADMIN", "USER", "MODERATOR", etc. Users can be assigned one or more roles, which determine what actions they are allowed to perform within the application.
+In Spring Security, roles are used to define the level of access that a user has to different parts of the application. Roles are typically defined as strings, such as "ADMIN", "USER", etc. Users can be assigned one or more roles, which determine what actions they are allowed to perform within the application.
 
 For example, an "ADMIN" role might have access to all parts of the application, while a "USER" role might only have access to a subset of the application's features. The specific roles and permissions can be configured in the application's security configuration.
 
