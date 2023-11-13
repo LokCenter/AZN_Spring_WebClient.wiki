@@ -107,6 +107,9 @@ To create a new application in Microsoft Azure, you can follow these steps:
 * userwebapp-ssl: This frontend application is used to create a user login interface, and it requires SSL encryption.
 * userwebapp: This frontend application is responsible for creating a user login interface, and SSL encryption is necessary for its operation.
 
+**Permissions - userwebapp-ssl**
+
+![image](https://github.com/LokCenter/AZN_Spring_WebClient/assets/43512582/8186b7ae-2726-4350-9f86-b3e20f07dad6)
 
 
 ##### Marry Spring Security with Azure
