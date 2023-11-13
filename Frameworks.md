@@ -101,6 +101,14 @@ To create a new application in Microsoft Azure, you can follow these steps:
 
 10. To grant the application access to resources and services, you can go to the API permissions section, select the desired API, and assign the necessary permissions to the application.
 
+**Default Apps** 
+
+* user-api: This backend application is responsible for OAuth 2.0 functionality.
+* userwebapp-ssl: This frontend application is used to create a user login interface, and it requires SSL encryption.
+* userwebapp: This frontend application is responsible for creating a user login interface, and SSL encryption is necessary for its operation.
+
+
+
 ##### Marry Spring Security with Azure
 
 In order to use the Microsoft login, the login had to be redirected to Microsoft. To make this possible, the Spring security configuration had to be extended with the Microsoft implementations. To do this, I had to create a `SecurityConfiguration` class that points to Microsoft when logging in.
