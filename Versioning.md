@@ -19,7 +19,7 @@ Both AZN_Spring_ResourceServer and AZN_Spring_WebClient use the same semantic ve
 where
 * X represents a major revision introducing a lot of code changes or feature editions that are likely to break.
 * Y represents a medium revision introducing fewer code changes or minor features that may still break. 
-* X represents a patch just improving or fixing existing code.
+* Z represents a patch just improving or fixing existing code.
 
 If a part is incremented, all subsequent parts are set to 0, so a major change might look like this:
 
