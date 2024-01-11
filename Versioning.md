@@ -8,7 +8,8 @@
 # Versioning releases of AZN
 ## Why versioning is needed
 Versioning is needed to keep track of and assign unique names to releases of a software. Not following a versioning scheme can cause confusion over the extent of changes in a release and disregarding versioning altogether makes it hard to tell when a build is deployed and moved to production.
-**Since AZN consists of two seperate apps (the resource server and the web client), their versioning is independent of each other and they don't necessarily match up in their versioning numbers.**
+
+**Since AZN consists of two separate apps (the resource server and the web client), their versioning is independent of each other and they don't necessarily match up in their versioning numbers.**
 
 ## Naming a release
 Both AZN_Spring_ResourceServer and AZN_Spring_WebClient use the same semantic versioning scheme of three integer parts:
@@ -46,4 +47,8 @@ Git tags are added in the local repository and point to a specific commit regard
 [Click here for more information on tags](https://git-scm.com/book/en/v2/Git-Basics-Tagging)
 
 ## Creating a release
-If the above has been followed a new release can be added in GitHub under **Releases** in the repo's **Code** tab. The current practice also includes mentioning since when the release has been running in production, as well as what package version and docker version are used in the **Notes**. Delete past releases if it's unnecessary to keep them.
+If the above has been followed a new release can be added in GitHub under **Releases** in the repo's **Code** tab. When creating the release, all that has to be done is selecting the tag from which to create the release, and adding info about the release in the **Notes**. Tarball and zip files containing the source code will be generated automatically.
+
+The current practice is to mention since when the release has been running in production, as well as what package version and docker version are used in the **Notes**. Delete past releases if it's unnecessary to keep them.
+
+![release-example](https://github.com/LokCenter/AZN_Spring_WebClient/assets/122256592/b532675a-a203-405e-97c1-453484f4b1da)
