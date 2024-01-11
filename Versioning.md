@@ -1,15 +1,16 @@
 # Contents
 1. [Versioning releases of AZN](#versioning-releases-of-azn)
     1. [Why versioning is needed](#why-versioning-is-needed)
-    2. [Naming a version](#naming-a-version)
+    2. [Naming a release](#naming-a-release)
     3. [About git tags](#about-git-tags)
     3. [Creating a release](#creating-a-release)
+
 # Versioning releases of AZN
 ## Why versioning is needed
 Versioning is needed to keep track of and assign unique names to releases of a software. Not following a versioning scheme can cause confusion over the extent of changes in a release and disregarding versioning altogether makes it hard to tell when a build is deployed and moved to production.
 **Since AZN consists of two seperate apps (the resource server and the web client), their versioning is independent of each other and they don't necessarily match up in their versioning numbers.**
 
-## Naming a version
+## Naming a release
 Both AZN_Spring_ResourceServer and AZN_Spring_WebClient use the same semantic versioning scheme of three integer parts:
 
 *_vX.Y.Z_*
