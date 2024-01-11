@@ -44,7 +44,7 @@ Git tags are added in the local repository and point to a specific commit regard
 
 `git push --tags`
 
-[Click here for more information on tags](https://git-scm.com/book/en/v2/Git-Basics-Tagging)
+[Visit this for more information on tags](https://git-scm.com/book/en/v2/Git-Basics-Tagging)
 
 ## Creating a release
 If the above has been followed a new release can be added in GitHub under **Releases** in the repo's **Code** tab. When creating the release, all that has to be done is selecting the tag from which to create the release, and adding info about the release in the **Notes**. Tarball and zip files containing the source code will be generated automatically.
