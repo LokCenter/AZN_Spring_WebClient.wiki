@@ -33,7 +33,7 @@ and a patch like this:
 
 > __v1.3.2 -> v1.3.3__
 
-Release tags start at version **v1.0**, which is the first release that was deployed to production. Earlier releases were not tagged but would have been some version of *_v0.Y.Z_*.
+Release tags start at version **v1.0.0**, which is the first release that was deployed to production. Earlier releases were not tagged but would have been some version of *_v0.Y.Z_*.
 
 ## About git tags
 In order to create a release, a unique git tag has to be assigned to a commit in the main branch's history.
