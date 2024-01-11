@@ -39,6 +39,7 @@ In order to create a release, a unique git tag has to be assigned to a commit in
 **A tag in git is never allowed to be duplicate, and proper usage of git forbids replacing an existing tag in order to reassign it.**
 
 Git tags are added in the local repository and point to a specific commit regardless of the branch that is currently checked out in the working tree. They can be pushed independently of code changes using the command
+
 `git push --tags`
 
 [Click here for more information on tags](https://git-scm.com/book/en/v2/Git-Basics-Tagging)
